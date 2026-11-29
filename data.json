@@ -1,13 +1,13 @@
 {
  "kind": "predictor-live-feed",
  "version": 1,
- "generatedAt": "2026-11-29T02:55:07Z",
+ "generatedAt": "2026-11-29T11:42:02Z",
  "source": "TennisExplorer daily matches pages, type=all, singles only",
  "timeNote": "Times are TennisExplorer display times, passed through unchanged.",
  "counts": {
-  "2026-11-28": 117,
-  "2026-11-29": 397,
-  "2026-11-30": 48
+  "2026-11-28": 122,
+  "2026-11-29": 511,
+  "2026-11-30": 74
  },
  "matches": [
   {
@@ -380,10 +380,22 @@
    "time": "13:30",
    "p1": "Hradecka L.",
    "p2": "Mrazova V.",
-   "sets": [],
-   "tb": [],
-   "status": "scheduled",
-   "winner": null
+   "sets": [
+    [
+     7,
+     5
+    ],
+    [
+     7,
+     6
+    ]
+   ],
+   "tb": [
+    null,
+    null
+   ],
+   "status": "finished",
+   "winner": "Hradecka L."
   },
   {
    "date": "2026-11-28",
@@ -391,12 +403,24 @@
    "level": "UTR",
    "sex": "W",
    "time": "13:15",
-   "p1": "Varsa A.",
-   "p2": "Svatikova L.",
-   "sets": [],
-   "tb": [],
-   "status": "scheduled",
-   "winner": null
+   "p1": "Svatikova L.",
+   "p2": "Varsa A.",
+   "sets": [
+    [
+     6,
+     3
+    ],
+    [
+     7,
+     6
+    ]
+   ],
+   "tb": [
+    null,
+    null
+   ],
+   "status": "finished",
+   "winner": "Svatikova L."
   },
   {
    "date": "2026-11-28",
@@ -476,13 +500,25 @@
    "tour": "UTR Pro Tennis Series 5",
    "level": "UTR",
    "sex": "W",
-   "time": "11:20",
-   "p1": "Hrdinkova D.",
-   "p2": "Franchi F.",
-   "sets": [],
-   "tb": [],
-   "status": "scheduled",
-   "winner": null
+   "time": "11:30",
+   "p1": "Franchi F.",
+   "p2": "Hrdinkova D.",
+   "sets": [
+    [
+     6,
+     2
+    ],
+    [
+     6,
+     4
+    ]
+   ],
+   "tb": [
+    null,
+    null
+   ],
+   "status": "finished",
+   "winner": "Franchi F."
   },
   {
    "date": "2026-11-28",
@@ -545,12 +581,29 @@
    "level": "UTR",
    "sex": "W",
    "time": "10:30",
-   "p1": "Wu H.",
-   "p2": "Avdeeva V.",
-   "sets": [],
-   "tb": [],
-   "status": "scheduled",
-   "winner": null
+   "p1": "Avdeeva V.",
+   "p2": "Wu H.",
+   "sets": [
+    [
+     6,
+     2
+    ],
+    [
+     0,
+     6
+    ],
+    [
+     6,
+     2
+    ]
+   ],
+   "tb": [
+    null,
+    null,
+    null
+   ],
+   "status": "finished",
+   "winner": "Avdeeva V."
   },
   {
    "date": "2026-11-28",
@@ -583,12 +636,24 @@
    "level": "UTR",
    "sex": "W",
    "time": "09:00",
-   "p1": "Anson Sanchez C.",
-   "p2": "Olariu A.",
-   "sets": [],
-   "tb": [],
-   "status": "scheduled",
-   "winner": null
+   "p1": "Olariu A.",
+   "p2": "Anson Sanchez C.",
+   "sets": [
+    [
+     6,
+     2
+    ],
+    [
+     6,
+     0
+    ]
+   ],
+   "tb": [
+    null,
+    null
+   ],
+   "status": "finished",
+   "winner": "Olariu A."
   },
   {
    "date": "2026-11-28",
@@ -675,6 +740,56 @@
    "tour": "UTR Pro Tennis Series 9",
    "level": "UTR",
    "sex": "W",
+   "time": "07:05",
+   "p1": "Collins O.",
+   "p2": "Carbis J.",
+   "sets": [
+    [
+     6,
+     1
+    ],
+    [
+     6,
+     0
+    ]
+   ],
+   "tb": [
+    null,
+    null
+   ],
+   "status": "finished",
+   "winner": "Collins O."
+  },
+  {
+   "date": "2026-11-28",
+   "tour": "UTR Pro Tennis Series 9",
+   "level": "UTR",
+   "sex": "W",
+   "time": "06:35",
+   "p1": "Swarbrick E.",
+   "p2": "Kim E.",
+   "sets": [
+    [
+     6,
+     1
+    ],
+    [
+     7,
+     6
+    ]
+   ],
+   "tb": [
+    null,
+    null
+   ],
+   "status": "finished",
+   "winner": "Swarbrick E."
+  },
+  {
+   "date": "2026-11-28",
+   "tour": "UTR Pro Tennis Series 9",
+   "level": "UTR",
+   "sex": "W",
    "time": "05:40",
    "p1": "Tran E.",
    "p2": "Nannapaneni L.",
@@ -729,6 +844,19 @@
    "time": "01:30",
    "p1": "Tran E.",
    "p2": "Khan A.",
+   "sets": [],
+   "tb": [],
+   "status": "scheduled",
+   "winner": null
+  },
+  {
+   "date": "2026-11-28",
+   "tour": "UTR Pro Tennis Series 9",
+   "level": "UTR",
+   "sex": "W",
+   "time": "01:30",
+   "p1": "Collins O.",
+   "p2": "Tsai V.",
    "sets": [],
    "tb": [],
    "status": "scheduled",
@@ -1060,12 +1188,24 @@
    "level": "UTR",
    "sex": "W",
    "time": "23:30",
-   "p1": "Smarty C.",
-   "p2": "Kwon B.",
-   "sets": [],
-   "tb": [],
-   "status": "scheduled",
-   "winner": null
+   "p1": "Kwon B.",
+   "p2": "Smarty C.",
+   "sets": [
+    [
+     6,
+     1
+    ],
+    [
+     6,
+     2
+    ]
+   ],
+   "tb": [
+    null,
+    null
+   ],
+   "status": "finished",
+   "winner": "Kwon B."
   },
   {
    "date": "2026-11-28",
@@ -2012,13 +2152,30 @@
    "tour": "UTR Pro Tennis Series 3",
    "level": "UTR",
    "sex": "M",
-   "time": "20:30",
-   "p1": "Lingua Lavallen A.",
-   "p2": "Vankan M.",
-   "sets": [],
-   "tb": [],
-   "status": "scheduled",
-   "winner": null
+   "time": "20:40",
+   "p1": "Vankan M.",
+   "p2": "Lingua Lavallen A.",
+   "sets": [
+    [
+     3,
+     6
+    ],
+    [
+     6,
+     3
+    ],
+    [
+     6,
+     2
+    ]
+   ],
+   "tb": [
+    null,
+    null,
+    null
+   ],
+   "status": "finished",
+   "winner": "Vankan M."
   },
   {
    "date": "2026-11-28",
@@ -2294,6 +2451,31 @@
    "tour": "UTR Pro Tennis Series 5",
    "level": "UTR",
    "sex": "M",
+   "time": "15:27",
+   "p1": "Lootsma N.",
+   "p2": "Valkusz M.",
+   "sets": [
+    [
+     6,
+     1
+    ],
+    [
+     6,
+     3
+    ]
+   ],
+   "tb": [
+    null,
+    null
+   ],
+   "status": "finished",
+   "winner": "Lootsma N."
+  },
+  {
+   "date": "2026-11-28",
+   "tour": "UTR Pro Tennis Series 5",
+   "level": "UTR",
+   "sex": "M",
    "time": "14:45",
    "p1": "Chetverikov R.",
    "p2": "Kis Balazs R.",
@@ -2380,12 +2562,29 @@
    "level": "UTR",
    "sex": "M",
    "time": "13:55",
-   "p1": "Krstic V.",
-   "p2": "Garcia Garcia A.",
-   "sets": [],
-   "tb": [],
-   "status": "scheduled",
-   "winner": null
+   "p1": "Garcia Garcia A.",
+   "p2": "Krstic V.",
+   "sets": [
+    [
+     3,
+     6
+    ],
+    [
+     6,
+     2
+    ],
+    [
+     7,
+     5
+    ]
+   ],
+   "tb": [
+    null,
+    null,
+    null
+   ],
+   "status": "finished",
+   "winner": "Garcia Garcia A."
   },
   {
    "date": "2026-11-28",
@@ -2522,13 +2721,25 @@
    "tour": "UTR Pro Tennis Series 5",
    "level": "UTR",
    "sex": "M",
-   "time": "10:30",
+   "time": "10:25",
    "p1": "Valkusz M.",
    "p2": "Kovacs V.",
-   "sets": [],
-   "tb": [],
-   "status": "scheduled",
-   "winner": null
+   "sets": [
+    [
+     6,
+     3
+    ],
+    [
+     6,
+     3
+    ]
+   ],
+   "tb": [
+    null,
+    null
+   ],
+   "status": "finished",
+   "winner": "Valkusz M."
   },
   {
    "date": "2026-11-28",
@@ -2586,19 +2797,6 @@
    "level": "UTR",
    "sex": "M",
    "time": "09:00",
-   "p1": "Romeo F.",
-   "p2": "Herberg A.",
-   "sets": [],
-   "tb": [],
-   "status": "scheduled",
-   "winner": null
-  },
-  {
-   "date": "2026-11-28",
-   "tour": "UTR Pro Tennis Series 5",
-   "level": "UTR",
-   "sex": "M",
-   "time": "09:00",
    "p1": "Corthey L.",
    "p2": "Janev K.",
    "sets": [
@@ -2622,6 +2820,31 @@
    ],
    "status": "finished",
    "winner": "Corthey L."
+  },
+  {
+   "date": "2026-11-28",
+   "tour": "UTR Pro Tennis Series 5",
+   "level": "UTR",
+   "sex": "M",
+   "time": "09:00",
+   "p1": "Romeo F.",
+   "p2": "Herberg A.",
+   "sets": [
+    [
+     6,
+     0
+    ],
+    [
+     6,
+     0
+    ]
+   ],
+   "tb": [
+    null,
+    null
+   ],
+   "status": "finished",
+   "winner": "Romeo F."
   },
   {
    "date": "2026-11-28",
@@ -2690,6 +2913,31 @@
    ],
    "status": "finished",
    "winner": "Stewart A."
+  },
+  {
+   "date": "2026-11-28",
+   "tour": "UTR Pro Tennis Series 9",
+   "level": "UTR",
+   "sex": "M",
+   "time": "05:15",
+   "p1": "Van Sambeek F.",
+   "p2": "Ibraimi Y.",
+   "sets": [
+    [
+     7,
+     6
+    ],
+    [
+     6,
+     1
+    ]
+   ],
+   "tb": [
+    null,
+    null
+   ],
+   "status": "finished",
+   "winner": "Van Sambeek F."
   },
   {
    "date": "2026-11-28",
@@ -2797,7 +3045,7 @@
    "tour": "Florianopolis challenger",
    "level": "Challenger",
    "sex": "M",
-   "time": "16:30Live streams1xBetBetVictorbet365",
+   "time": "16:30Live streams1xBetBetVictorbet365Unibet",
    "p1": "La Serna J. (4)",
    "p2": "Meligeni Rodrigues Alves F.",
    "sets": [],
@@ -2810,46 +3058,92 @@
    "tour": "Playford 2 challenger",
    "level": "Challenger",
    "sex": "M",
-   "time": "01:40Live streamsBetVictorbet365",
+   "time": "01:40",
    "p1": "Sweeny D. (1)",
    "p2": "Schoolkate T. (2)",
-   "sets": [],
-   "tb": [],
-   "status": "scheduled",
-   "winner": null
+   "sets": [
+    [
+     6,
+     4
+    ],
+    [
+     3,
+     6
+    ],
+    [
+     7,
+     6
+    ]
+   ],
+   "tb": [
+    null,
+    null,
+    13
+   ],
+   "status": "finished",
+   "winner": "Sweeny D. (1)"
   },
   {
    "date": "2026-11-29",
    "tour": "Yokohama challenger",
    "level": "Challenger",
    "sex": "M",
-   "time": "03:40Live streams1xBetBetVictorbet365BetssonUnibet",
-   "p1": "Matsuoka H. (6)",
-   "p2": "Imamura M.",
-   "sets": [],
-   "tb": [],
-   "status": "scheduled",
-   "winner": null
+   "time": "03:40",
+   "p1": "Imamura M.",
+   "p2": "Matsuoka H. (6)",
+   "sets": [
+    [
+     6,
+     3
+    ],
+    [
+     7,
+     5
+    ]
+   ],
+   "tb": [
+    null,
+    null
+   ],
+   "status": "finished",
+   "winner": "Imamura M."
   },
   {
    "date": "2026-11-29",
    "tour": "Ankara challenger",
    "level": "Challenger",
    "sex": "M",
-   "time": "10:00Live streams1xBetbet365BetVictor",
-   "p1": "Faurel T. (3)",
-   "p2": "Duran T.",
-   "sets": [],
-   "tb": [],
-   "status": "scheduled",
-   "winner": null
+   "time": "10:10",
+   "p1": "Duran T.",
+   "p2": "Faurel T. (3)",
+   "sets": [
+    [
+     2,
+     6
+    ],
+    [
+     6,
+     3
+    ],
+    [
+     6,
+     4
+    ]
+   ],
+   "tb": [
+    null,
+    null,
+    null
+   ],
+   "status": "finished",
+   "winner": "Duran T."
   },
   {
    "date": "2026-11-29",
    "tour": "Monastir 2 challenger",
    "level": "Challenger",
    "sex": "M",
-   "time": "11:00Live streamsbet365BetVictor",
+   "time": "11:15Live streamsbet365BetVictor",
    "p1": "Debru G.",
    "p2": "Tabacco G.",
    "sets": [],
@@ -2887,7 +3181,7 @@
    "tour": "San Salvador challenger",
    "level": "Challenger",
    "sex": "M",
-   "time": "19:00",
+   "time": "19:00Live streams1xBetbet365",
    "p1": "Legout T. (1)",
    "p2": "Alvarez Valdes L.",
    "sets": [],
@@ -2900,33 +3194,62 @@
    "tour": "Hersonissos 6 challenger",
    "level": "Challenger",
    "sex": "M",
-   "time": "09:00Live streams1xBetbet365BetVictor",
+   "time": "09:05",
    "p1": "Ovcharenko O.",
    "p2": "Henning P. (2)",
-   "sets": [],
-   "tb": [],
-   "status": "scheduled",
-   "winner": null
+   "sets": [
+    [
+     5,
+     7
+    ],
+    [
+     6,
+     3
+    ],
+    [
+     6,
+     4
+    ]
+   ],
+   "tb": [
+    null,
+    null,
+    null
+   ],
+   "status": "finished",
+   "winner": "Ovcharenko O."
   },
   {
    "date": "2026-11-29",
    "tour": "Hersonissos 6 challenger",
    "level": "Challenger",
    "sex": "M",
-   "time": "06:00Live streamsbet3651xBet",
-   "p1": "Singh K.",
-   "p2": "Rejchtman Vinciguerra W.",
-   "sets": [],
-   "tb": [],
-   "status": "scheduled",
-   "winner": null
+   "time": "06:00",
+   "p1": "Rejchtman Vinciguerra W.",
+   "p2": "Singh K.",
+   "sets": [
+    [
+     6,
+     4
+    ],
+    [
+     6,
+     4
+    ]
+   ],
+   "tb": [
+    null,
+    null
+   ],
+   "status": "finished",
+   "winner": "Rejchtman Vinciguerra W."
   },
   {
    "date": "2026-11-29",
    "tour": "Hersonissos 6 challenger",
    "level": "Challenger",
    "sex": "M",
-   "time": "11:30Live streamsbet3651xBet",
+   "time": "11:40Live streamsbet3651xBet",
    "p1": "Paroulek T.",
    "p2": "Siniakov D.",
    "sets": [],
@@ -2939,39 +3262,80 @@
    "tour": "Hersonissos 6 challenger",
    "level": "Challenger",
    "sex": "M",
-   "time": "08:00Live streams1xBet",
-   "p1": "Gima S.",
-   "p2": "Behrmann T.",
-   "sets": [],
-   "tb": [],
-   "status": "scheduled",
-   "winner": null
+   "time": "08:00",
+   "p1": "Behrmann T.",
+   "p2": "Gima S.",
+   "sets": [
+    [
+     6,
+     1
+    ],
+    [
+     6,
+     2
+    ]
+   ],
+   "tb": [
+    null,
+    null
+   ],
+   "status": "finished",
+   "winner": "Behrmann T."
   },
   {
    "date": "2026-11-29",
    "tour": "Hersonissos 6 challenger",
    "level": "Challenger",
    "sex": "M",
-   "time": "08:30Live streams1xBet",
+   "time": "08:30",
    "p1": "Basile P.",
    "p2": "Gannon C.",
-   "sets": [],
-   "tb": [],
-   "status": "scheduled",
-   "winner": null
+   "sets": [
+    [
+     6,
+     2
+    ],
+    [
+     3,
+     6
+    ],
+    [
+     6,
+     1
+    ]
+   ],
+   "tb": [
+    null,
+    null,
+    null
+   ],
+   "status": "finished",
+   "winner": "Basile P."
   },
   {
    "date": "2026-11-29",
    "tour": "Hersonissos 6 challenger",
    "level": "Challenger",
    "sex": "M",
-   "time": "09:00Live streams1xBet",
-   "p1": "Arzhankin A.",
-   "p2": "Purtseladze S.",
-   "sets": [],
-   "tb": [],
-   "status": "scheduled",
-   "winner": null
+   "time": "09:00",
+   "p1": "Purtseladze S.",
+   "p2": "Arzhankin A.",
+   "sets": [
+    [
+     7,
+     5
+    ],
+    [
+     7,
+     6
+    ]
+   ],
+   "tb": [
+    null,
+    2
+   ],
+   "status": "finished",
+   "winner": "Purtseladze S."
   },
   {
    "date": "2026-11-29",
@@ -3018,7 +3382,169 @@
    "level": "UTR",
    "sex": "M",
    "time": "01:00",
-   "p1": "Gibson J.",
+   "p1": "Chodur A.",
+   "p2": "Gibson J.",
+   "sets": [
+    [
+     6,
+     3
+    ],
+    [
+     7,
+     5
+    ]
+   ],
+   "tb": [
+    null,
+    null
+   ],
+   "status": "finished",
+   "winner": "Chodur A."
+  },
+  {
+   "date": "2026-11-29",
+   "tour": "UTR Pro Tennis Series 3",
+   "level": "UTR",
+   "sex": "M",
+   "time": "01:20",
+   "p1": "Cruz C.",
+   "p2": "Mangat D.",
+   "sets": [
+    [
+     5,
+     7
+    ],
+    [
+     6,
+     2
+    ],
+    [
+     6,
+     2
+    ]
+   ],
+   "tb": [
+    null,
+    null,
+    null
+   ],
+   "status": "finished",
+   "winner": "Cruz C."
+  },
+  {
+   "date": "2026-11-29",
+   "tour": "UTR Pro Tennis Series 3",
+   "level": "UTR",
+   "sex": "M",
+   "time": "01:45",
+   "p1": "Loizas A.",
+   "p2": "Barthes T.",
+   "sets": [
+    [
+     6,
+     3
+    ],
+    [
+     7,
+     5
+    ]
+   ],
+   "tb": [
+    null,
+    null
+   ],
+   "status": "finished",
+   "winner": "Loizas A."
+  },
+  {
+   "date": "2026-11-29",
+   "tour": "UTR Pro Tennis Series 3",
+   "level": "UTR",
+   "sex": "M",
+   "time": "02:10",
+   "p1": "Ludoski Z.",
+   "p2": "Huysmans A.",
+   "sets": [
+    [
+     5,
+     7
+    ],
+    [
+     6,
+     4
+    ],
+    [
+     6,
+     2
+    ]
+   ],
+   "tb": [
+    null,
+    null,
+    null
+   ],
+   "status": "finished",
+   "winner": "Ludoski Z."
+  },
+  {
+   "date": "2026-11-29",
+   "tour": "UTR Pro Tennis Series 3",
+   "level": "UTR",
+   "sex": "M",
+   "time": "16:30",
+   "p1": "Doria L.",
+   "p2": "Vietri B.",
+   "sets": [],
+   "tb": [],
+   "status": "scheduled",
+   "winner": null
+  },
+  {
+   "date": "2026-11-29",
+   "tour": "UTR Pro Tennis Series 3",
+   "level": "UTR",
+   "sex": "M",
+   "time": "16:30",
+   "p1": "Franchini S.",
+   "p2": "Meneo T.",
+   "sets": [],
+   "tb": [],
+   "status": "scheduled",
+   "winner": null
+  },
+  {
+   "date": "2026-11-29",
+   "tour": "UTR Pro Tennis Series 3",
+   "level": "UTR",
+   "sex": "M",
+   "time": "16:30",
+   "p1": "Crosio F.",
+   "p2": "Jara-Lozano N.",
+   "sets": [],
+   "tb": [],
+   "status": "scheduled",
+   "winner": null
+  },
+  {
+   "date": "2026-11-29",
+   "tour": "UTR Pro Tennis Series 3",
+   "level": "UTR",
+   "sex": "M",
+   "time": "18:00",
+   "p1": "Carraro L.",
+   "p2": "Vankan M.",
+   "sets": [],
+   "tb": [],
+   "status": "scheduled",
+   "winner": null
+  },
+  {
+   "date": "2026-11-29",
+   "tour": "UTR Pro Tennis Series 3",
+   "level": "UTR",
+   "sex": "M",
+   "time": "19:00",
+   "p1": "Juuhl Sivertsen S.",
    "p2": "Chodur A.",
    "sets": [],
    "tb": [],
@@ -3030,9 +3556,9 @@
    "tour": "UTR Pro Tennis Series 3",
    "level": "UTR",
    "sex": "M",
-   "time": "01:20",
-   "p1": "Mangat D.",
-   "p2": "Cruz C.",
+   "time": "19:00",
+   "p1": "Berger B.",
+   "p2": "Huysmans A.",
    "sets": [],
    "tb": [],
    "status": "scheduled",
@@ -3043,8 +3569,73 @@
    "tour": "UTR Pro Tennis Series 3",
    "level": "UTR",
    "sex": "M",
-   "time": "01:45",
-   "p1": "Barthes T.",
+   "time": "19:00",
+   "p1": "Tallakson A.",
+   "p2": "Ludoski Z.",
+   "sets": [],
+   "tb": [],
+   "status": "scheduled",
+   "winner": null
+  },
+  {
+   "date": "2026-11-29",
+   "tour": "UTR Pro Tennis Series 3",
+   "level": "UTR",
+   "sex": "M",
+   "time": "20:10",
+   "p1": "Cruz C.",
+   "p2": "Nagy B.",
+   "sets": [],
+   "tb": [],
+   "status": "scheduled",
+   "winner": null
+  },
+  {
+   "date": "2026-11-29",
+   "tour": "UTR Pro Tennis Series 3",
+   "level": "UTR",
+   "sex": "M",
+   "time": "20:10",
+   "p1": "Mangat D.",
+   "p2": "Patoux B.",
+   "sets": [],
+   "tb": [],
+   "status": "scheduled",
+   "winner": null
+  },
+  {
+   "date": "2026-11-29",
+   "tour": "UTR Pro Tennis Series 3",
+   "level": "UTR",
+   "sex": "M",
+   "time": "20:10",
+   "p1": "Van Loben Sels E.",
+   "p2": "Gibson J.",
+   "sets": [],
+   "tb": [],
+   "status": "scheduled",
+   "winner": null
+  },
+  {
+   "date": "2026-11-29",
+   "tour": "UTR Pro Tennis Series 3",
+   "level": "UTR",
+   "sex": "M",
+   "time": "22:00",
+   "p1": "Clark M.",
+   "p2": "Barthes T.",
+   "sets": [],
+   "tb": [],
+   "status": "scheduled",
+   "winner": null
+  },
+  {
+   "date": "2026-11-29",
+   "tour": "UTR Pro Tennis Series 3",
+   "level": "UTR",
+   "sex": "M",
+   "time": "22:00",
+   "p1": "Hammond L.",
    "p2": "Loizas A.",
    "sets": [],
    "tb": [],
@@ -3053,16 +3644,28 @@
   },
   {
    "date": "2026-11-29",
-   "tour": "UTR Pro Tennis Series 3",
+   "tour": "UTR Pro Tennis Series 5",
    "level": "UTR",
    "sex": "M",
-   "time": "02:10",
-   "p1": "Ludoski Z.",
-   "p2": "Huysmans A.",
-   "sets": [],
-   "tb": [],
-   "status": "scheduled",
-   "winner": null
+   "time": "08:30",
+   "p1": "De Ruiter C.",
+   "p2": "McDonnell C.",
+   "sets": [
+    [
+     6,
+     3
+    ],
+    [
+     6,
+     2
+    ]
+   ],
+   "tb": [
+    null,
+    null
+   ],
+   "status": "finished",
+   "winner": "De Ruiter C."
   },
   {
    "date": "2026-11-29",
@@ -3082,7 +3685,71 @@
    "tour": "UTR Pro Tennis Series 5",
    "level": "UTR",
    "sex": "M",
-   "time": "10:15",
+   "time": "09:00",
+   "p1": "Ayllon Prado A.",
+   "p2": "Seres F.",
+   "sets": [],
+   "tb": [],
+   "status": "scheduled",
+   "winner": null
+  },
+  {
+   "date": "2026-11-29",
+   "tour": "UTR Pro Tennis Series 5",
+   "level": "UTR",
+   "sex": "M",
+   "time": "09:00",
+   "p1": "Kisantal B.",
+   "p2": "Sallay P.",
+   "sets": [
+    [
+     7,
+     6
+    ],
+    [
+     6,
+     4
+    ]
+   ],
+   "tb": [
+    null,
+    null
+   ],
+   "status": "finished",
+   "winner": "Kisantal B."
+  },
+  {
+   "date": "2026-11-29",
+   "tour": "UTR Pro Tennis Series 5",
+   "level": "UTR",
+   "sex": "M",
+   "time": "10:00",
+   "p1": "Madarasz G.",
+   "p2": "Chetverikov R.",
+   "sets": [],
+   "tb": [],
+   "status": "scheduled",
+   "winner": null
+  },
+  {
+   "date": "2026-11-29",
+   "tour": "UTR Pro Tennis Series 5",
+   "level": "UTR",
+   "sex": "M",
+   "time": "10:20",
+   "p1": "Porras J.",
+   "p2": "Naharro D.",
+   "sets": [],
+   "tb": [],
+   "status": "scheduled",
+   "winner": null
+  },
+  {
+   "date": "2026-11-29",
+   "tour": "UTR Pro Tennis Series 5",
+   "level": "UTR",
+   "sex": "M",
+   "time": "11:10",
    "p1": "Garcia Garcia A.",
    "p2": "Gimenez Perez C.",
    "sets": [],
@@ -3095,9 +3762,22 @@
    "tour": "UTR Pro Tennis Series 5",
    "level": "UTR",
    "sex": "M",
-   "time": "10:15",
+   "time": "11:10",
    "p1": "Romeo F.",
    "p2": "Corthey L.",
+   "sets": [],
+   "tb": [],
+   "status": "scheduled",
+   "winner": null
+  },
+  {
+   "date": "2026-11-29",
+   "tour": "UTR Pro Tennis Series 5",
+   "level": "UTR",
+   "sex": "M",
+   "time": "11:30",
+   "p1": "Mitev A.",
+   "p2": "Gubi T.",
    "sets": [],
    "tb": [],
    "status": "scheduled",
@@ -3111,23 +3791,27 @@
    "time": "01:30",
    "p1": "Ishikawa H.",
    "p2": "Girdler J.",
-   "sets": [],
-   "tb": [],
-   "status": "scheduled",
-   "winner": null
-  },
-  {
-   "date": "2026-11-29",
-   "tour": "UTR Pro Tennis Series 9",
-   "level": "UTR",
-   "sex": "M",
-   "time": "01:30",
-   "p1": "Bagaric D.",
-   "p2": "Valsamis E.",
-   "sets": [],
-   "tb": [],
-   "status": "scheduled",
-   "winner": null
+   "sets": [
+    [
+     3,
+     6
+    ],
+    [
+     6,
+     1
+    ],
+    [
+     7,
+     6
+    ]
+   ],
+   "tb": [
+    null,
+    null,
+    null
+   ],
+   "status": "finished",
+   "winner": "Ishikawa H."
   },
   {
    "date": "2026-11-29",
@@ -3137,10 +3821,22 @@
    "time": "01:30",
    "p1": "Jones S.",
    "p2": "Brown O.",
-   "sets": [],
-   "tb": [],
-   "status": "scheduled",
-   "winner": null
+   "sets": [
+    [
+     6,
+     3
+    ],
+    [
+     6,
+     1
+    ]
+   ],
+   "tb": [
+    null,
+    null
+   ],
+   "status": "finished",
+   "winner": "Jones S."
   },
   {
    "date": "2026-11-29",
@@ -3148,8 +3844,149 @@
    "level": "UTR",
    "sex": "M",
    "time": "01:30",
-   "p1": "Connaughton L.",
-   "p2": "Stewart A.",
+   "p1": "Stewart A.",
+   "p2": "Connaughton L.",
+   "sets": [
+    [
+     6,
+     4
+    ],
+    [
+     6,
+     3
+    ]
+   ],
+   "tb": [
+    null,
+    null
+   ],
+   "status": "finished",
+   "winner": "Stewart A."
+  },
+  {
+   "date": "2026-11-29",
+   "tour": "UTR Pro Tennis Series 9",
+   "level": "UTR",
+   "sex": "M",
+   "time": "01:30",
+   "p1": "Bagaric D.",
+   "p2": "Valsamis E.",
+   "sets": [
+    [
+     7,
+     5
+    ],
+    [
+     6,
+     1
+    ]
+   ],
+   "tb": [
+    null,
+    null
+   ],
+   "status": "finished",
+   "winner": "Bagaric D."
+  },
+  {
+   "date": "2026-11-29",
+   "tour": "Bogotá challenger",
+   "level": "Challenger",
+   "sex": "M",
+   "time": "16:00Live streamsbet365",
+   "p1": "Rodriguez C.",
+   "p2": "Alvarado P. (12)",
+   "sets": [],
+   "tb": [],
+   "status": "scheduled",
+   "winner": null
+  },
+  {
+   "date": "2026-11-29",
+   "tour": "Bogotá challenger",
+   "level": "Challenger",
+   "sex": "M",
+   "time": "16:00Live streamsBetssonbet365",
+   "p1": "Perez B.",
+   "p2": "Rengifo F. (7)",
+   "sets": [],
+   "tb": [],
+   "status": "scheduled",
+   "winner": null
+  },
+  {
+   "date": "2026-11-29",
+   "tour": "Bogotá challenger",
+   "level": "Challenger",
+   "sex": "M",
+   "time": "16:00Live streamsBetssonbet365",
+   "p1": "Trujillo Hernandez J.",
+   "p2": "Hollender N. (11)",
+   "sets": [],
+   "tb": [],
+   "status": "scheduled",
+   "winner": null
+  },
+  {
+   "date": "2026-11-29",
+   "tour": "Bogotá challenger",
+   "level": "Challenger",
+   "sex": "M",
+   "time": "17:30",
+   "p1": "Tenti F. (5)",
+   "p2": "Serrano S.",
+   "sets": [],
+   "tb": [],
+   "status": "scheduled",
+   "winner": null
+  },
+  {
+   "date": "2026-11-29",
+   "tour": "Bogotá challenger",
+   "level": "Challenger",
+   "sex": "M",
+   "time": "17:30Live streamsBetssonbet365",
+   "p1": "Ganesan A. (6)",
+   "p2": "Urrea A.",
+   "sets": [],
+   "tb": [],
+   "status": "scheduled",
+   "winner": null
+  },
+  {
+   "date": "2026-11-29",
+   "tour": "Bogotá challenger",
+   "level": "Challenger",
+   "sex": "M",
+   "time": "17:30Live streamsBetssonbet365",
+   "p1": "Beltran Rubio M.",
+   "p2": "Voelzke G. (8)",
+   "sets": [],
+   "tb": [],
+   "status": "scheduled",
+   "winner": null
+  },
+  {
+   "date": "2026-11-29",
+   "tour": "Bogotá challenger",
+   "level": "Challenger",
+   "sex": "M",
+   "time": "18:20",
+   "p1": "Castaneda Moncada J.",
+   "p2": "Bernard A. (10)",
+   "sets": [],
+   "tb": [],
+   "status": "scheduled",
+   "winner": null
+  },
+  {
+   "date": "2026-11-29",
+   "tour": "Bogotá challenger",
+   "level": "Challenger",
+   "sex": "M",
+   "time": "18:20",
+   "p1": "Oliveira B.",
+   "p2": "Hernandez Ramirez S. (9)",
    "sets": [],
    "tb": [],
    "status": "scheduled",
@@ -3160,39 +3997,80 @@
    "tour": "Chisinau 2 challenger",
    "level": "Challenger",
    "sex": "M",
-   "time": "09:30Live streamsbet365BetVictor",
+   "time": "09:30",
+   "p1": "Charlton J. (11)",
+   "p2": "Gorban A.",
+   "sets": [
+    [
+     6,
+     4
+    ],
+    [
+     6,
+     0
+    ]
+   ],
+   "tb": [
+    null,
+    null
+   ],
+   "status": "finished",
+   "winner": "Charlton J. (11)"
+  },
+  {
+   "date": "2026-11-29",
+   "tour": "Chisinau 2 challenger",
+   "level": "Challenger",
+   "sex": "M",
+   "time": "09:40",
    "p1": "Guttau N. (4)",
    "p2": "Crisostomo G.",
-   "sets": [],
-   "tb": [],
-   "status": "scheduled",
-   "winner": null
+   "sets": [
+    [
+     4,
+     6
+    ],
+    [
+     6,
+     3
+    ],
+    [
+     6,
+     3
+    ]
+   ],
+   "tb": [
+    null,
+    null,
+    null
+   ],
+   "status": "finished",
+   "winner": "Guttau N. (4)"
   },
   {
    "date": "2026-11-29",
    "tour": "Chisinau 2 challenger",
    "level": "Challenger",
    "sex": "M",
-   "time": "09:30",
-   "p1": "Gorban A.",
-   "p2": "Charlton J. (11)",
-   "sets": [],
-   "tb": [],
-   "status": "scheduled",
-   "winner": null
-  },
-  {
-   "date": "2026-11-29",
-   "tour": "Chisinau 2 challenger",
-   "level": "Challenger",
-   "sex": "M",
-   "time": "09:30",
+   "time": "09:40",
    "p1": "Rottoli L. (6)",
    "p2": "Gliga A.",
-   "sets": [],
-   "tb": [],
-   "status": "scheduled",
-   "winner": null
+   "sets": [
+    [
+     6,
+     0
+    ],
+    [
+     6,
+     1
+    ]
+   ],
+   "tb": [
+    null,
+    null
+   ],
+   "status": "finished",
+   "winner": "Rottoli L. (6)"
   },
   {
    "date": "2026-11-29",
@@ -3202,30 +4080,29 @@
    "time": "10:40",
    "p1": "Pieleanu R. (5)",
    "p2": "Coman A.",
-   "sets": [],
-   "tb": [],
-   "status": "scheduled",
-   "winner": null
+   "sets": [
+    [
+     6,
+     4
+    ],
+    [
+     6,
+     1
+    ]
+   ],
+   "tb": [
+    null,
+    null
+   ],
+   "status": "finished",
+   "winner": "Pieleanu R. (5)"
   },
   {
    "date": "2026-11-29",
    "tour": "Chisinau 2 challenger",
    "level": "Challenger",
    "sex": "M",
-   "time": "11:00Live streamsbet365BetVictor",
-   "p1": "Genier T.",
-   "p2": "Okonkwo O. (12)",
-   "sets": [],
-   "tb": [],
-   "status": "scheduled",
-   "winner": null
-  },
-  {
-   "date": "2026-11-29",
-   "tour": "Chisinau 2 challenger",
-   "level": "Challenger",
-   "sex": "M",
-   "time": "11:00Live streamsbet365BetVictor",
+   "time": "11:20Live streamsbet365BetVictor",
    "p1": "Melnic V.",
    "p2": "Klok D. (10)",
    "sets": [],
@@ -3238,33 +4115,7 @@
    "tour": "Chisinau 2 challenger",
    "level": "Challenger",
    "sex": "M",
-   "time": "12:30Live streamsbet365BetVictor",
-   "p1": "Mackinlay J.",
-   "p2": "Jones B. (9)",
-   "sets": [],
-   "tb": [],
-   "status": "scheduled",
-   "winner": null
-  },
-  {
-   "date": "2026-11-29",
-   "tour": "Chisinau 2 challenger",
-   "level": "Challenger",
-   "sex": "M",
-   "time": "12:30Live streamsbet365BetVictor",
-   "p1": "Guna R. (3)",
-   "p2": "Ilkel C.",
-   "sets": [],
-   "tb": [],
-   "status": "scheduled",
-   "winner": null
-  },
-  {
-   "date": "2026-11-29",
-   "tour": "Chisinau 2 challenger",
-   "level": "Challenger",
-   "sex": "M",
-   "time": "12:30Live streamsbet365BetVictor",
+   "time": "12:00Live streamsbet365BetVictor",
    "p1": "Frydrych V.",
    "p2": "Colombo A. (8)",
    "sets": [],
@@ -3277,7 +4128,59 @@
    "tour": "Chisinau 2 challenger",
    "level": "Challenger",
    "sex": "M",
-   "time": "13:00",
+   "time": "12:10Live streamsbet365BetVictor",
+   "p1": "Genier T.",
+   "p2": "Okonkwo O. (12)",
+   "sets": [],
+   "tb": [],
+   "status": "scheduled",
+   "winner": null
+  },
+  {
+   "date": "2026-11-29",
+   "tour": "Chisinau 2 challenger",
+   "level": "Challenger",
+   "sex": "M",
+   "time": "13:00Live streamsbet365BetVictor",
+   "p1": "Mackinlay J.",
+   "p2": "Jones B. (9)",
+   "sets": [],
+   "tb": [],
+   "status": "scheduled",
+   "winner": null
+  },
+  {
+   "date": "2026-11-29",
+   "tour": "Chisinau 2 challenger",
+   "level": "Challenger",
+   "sex": "M",
+   "time": "13:30Live streamsbet365BetVictor",
+   "p1": "Sheehy J. (2)",
+   "p2": "Jovanovic P.",
+   "sets": [],
+   "tb": [],
+   "status": "scheduled",
+   "winner": null
+  },
+  {
+   "date": "2026-11-29",
+   "tour": "Chisinau 2 challenger",
+   "level": "Challenger",
+   "sex": "M",
+   "time": "13:30Live streamsbet365BetVictor",
+   "p1": "Guna R. (3)",
+   "p2": "Ilkel C.",
+   "sets": [],
+   "tb": [],
+   "status": "scheduled",
+   "winner": null
+  },
+  {
+   "date": "2026-11-29",
+   "tour": "Chisinau 2 challenger",
+   "level": "Challenger",
+   "sex": "M",
+   "time": "13:40",
    "p1": "Gonzalez Fernandez M. (1)",
    "p2": "Malirz K.",
    "sets": [],
@@ -3290,22 +4193,9 @@
    "tour": "Chisinau 2 challenger",
    "level": "Challenger",
    "sex": "M",
-   "time": "14:00Live streamsbet365BetVictor",
+   "time": "15:00Live streamsbet365BetVictor",
    "p1": "Ozdemir S.",
    "p2": "Talan Lopatic L. (7)",
-   "sets": [],
-   "tb": [],
-   "status": "scheduled",
-   "winner": null
-  },
-  {
-   "date": "2026-11-29",
-   "tour": "Chisinau 2 challenger",
-   "level": "Challenger",
-   "sex": "M",
-   "time": "14:00Live streamsbet365BetVictor",
-   "p1": "Sheehy J. (2)",
-   "p2": "Jovanovic P.",
    "sets": [],
    "tb": [],
    "status": "scheduled",
@@ -3525,19 +4415,6 @@
    "level": "Challenger",
    "sex": "M",
    "time": "--:--",
-   "p1": "Zielinski N.",
-   "p2": "Asaba A.",
-   "sets": [],
-   "tb": [],
-   "status": "scheduled",
-   "winner": null
-  },
-  {
-   "date": "2026-11-29",
-   "tour": "Chisinau 2 challenger",
-   "level": "Challenger",
-   "sex": "M",
-   "time": "--:--",
    "p1": "Qadir I.",
    "p2": "Isaev K.",
    "sets": [],
@@ -3577,21 +4454,8 @@
    "level": "Challenger",
    "sex": "M",
    "time": "--:--",
-   "p1": "Mintz Z.",
-   "p2": "Tylek P.",
-   "sets": [],
-   "tb": [],
-   "status": "scheduled",
-   "winner": null
-  },
-  {
-   "date": "2026-11-29",
-   "tour": "Chisinau 2 challenger",
-   "level": "Challenger",
-   "sex": "M",
-   "time": "--:--",
-   "p1": "Humayou P.",
-   "p2": "Lutkovskii R.",
+   "p1": "Lutkovskii R.",
+   "p2": "Humayou P.",
    "sets": [],
    "tb": [],
    "status": "scheduled",
@@ -3631,19 +4495,6 @@
    "time": "--:--",
    "p1": "Bogatov D.",
    "p2": "Bastola A.",
-   "sets": [],
-   "tb": [],
-   "status": "scheduled",
-   "winner": null
-  },
-  {
-   "date": "2026-11-29",
-   "tour": "Chisinau 2 challenger",
-   "level": "Challenger",
-   "sex": "M",
-   "time": "--:--",
-   "p1": "Bajurko A.",
-   "p2": "Ecker E.",
    "sets": [],
    "tb": [],
    "status": "scheduled",
@@ -3720,8 +4571,8 @@
    "level": "Challenger",
    "sex": "M",
    "time": "--:--",
-   "p1": "Hosseinzadeh M.",
-   "p2": "Samaha G.",
+   "p1": "Samaha G.",
+   "p2": "Hosseinzadeh M.",
    "sets": [],
    "tb": [],
    "status": "scheduled",
@@ -3787,19 +4638,6 @@
    "time": "--:--",
    "p1": "Guo X.",
    "p2": "Gregoriou G.",
-   "sets": [],
-   "tb": [],
-   "status": "scheduled",
-   "winner": null
-  },
-  {
-   "date": "2026-11-29",
-   "tour": "Chisinau 2 challenger",
-   "level": "Challenger",
-   "sex": "M",
-   "time": "--:--",
-   "p1": "Suresh D.",
-   "p2": "Rizwan M.",
    "sets": [],
    "tb": [],
    "status": "scheduled",
@@ -3969,19 +4807,6 @@
    "time": "--:--",
    "p1": "Stojanovic S.",
    "p2": "Scharner B.",
-   "sets": [],
-   "tb": [],
-   "status": "scheduled",
-   "winner": null
-  },
-  {
-   "date": "2026-11-29",
-   "tour": "Chisinau 2 challenger",
-   "level": "Challenger",
-   "sex": "M",
-   "time": "--:--",
-   "p1": "Shchelkachev K.",
-   "p2": "Rosell Cervera C.",
    "sets": [],
    "tb": [],
    "status": "scheduled",
@@ -4305,8 +5130,8 @@
    "level": "Challenger",
    "sex": "M",
    "time": "--:--",
-   "p1": "Perfetti N.",
-   "p2": "Profili D.",
+   "p1": "Profili D.",
+   "p2": "Perfetti N.",
    "sets": [],
    "tb": [],
    "status": "scheduled",
@@ -5861,12 +6686,853 @@
   },
   {
    "date": "2026-11-29",
-   "tour": "Hersonissos 7 challenger",
+   "tour": "Chisinau 2 challenger",
    "level": "Challenger",
    "sex": "M",
-   "time": "09:00Live streams1xBetbet365BetVictor",
-   "p1": "Chatziavraam N.",
-   "p2": "Kountourakis I. (10)",
+   "time": "--:--",
+   "p1": "Shchelkachev K.",
+   "p2": "Cerelli G.",
+   "sets": [],
+   "tb": [],
+   "status": "scheduled",
+   "winner": null
+  },
+  {
+   "date": "2026-11-29",
+   "tour": "Chisinau 2 challenger",
+   "level": "Challenger",
+   "sex": "M",
+   "time": "--:--",
+   "p1": "Acioly L.",
+   "p2": "Almeida Junior E.",
+   "sets": [],
+   "tb": [],
+   "status": "scheduled",
+   "winner": null
+  },
+  {
+   "date": "2026-11-29",
+   "tour": "Chisinau 2 challenger",
+   "level": "Challenger",
+   "sex": "M",
+   "time": "--:--",
+   "p1": "Noatto K.",
+   "p2": "Barbiero A.",
+   "sets": [],
+   "tb": [],
+   "status": "scheduled",
+   "winner": null
+  },
+  {
+   "date": "2026-11-29",
+   "tour": "Chisinau 2 challenger",
+   "level": "Challenger",
+   "sex": "M",
+   "time": "--:--",
+   "p1": "Cunha B.",
+   "p2": "Munua T.",
+   "sets": [],
+   "tb": [],
+   "status": "scheduled",
+   "winner": null
+  },
+  {
+   "date": "2026-11-29",
+   "tour": "Chisinau 2 challenger",
+   "level": "Challenger",
+   "sex": "M",
+   "time": "--:--",
+   "p1": "Marini F.",
+   "p2": "Leal V.",
+   "sets": [],
+   "tb": [],
+   "status": "scheduled",
+   "winner": null
+  },
+  {
+   "date": "2026-11-29",
+   "tour": "Chisinau 2 challenger",
+   "level": "Challenger",
+   "sex": "M",
+   "time": "--:--",
+   "p1": "Magalhaes C.",
+   "p2": "Roveri Sidney G.",
+   "sets": [],
+   "tb": [],
+   "status": "scheduled",
+   "winner": null
+  },
+  {
+   "date": "2026-11-29",
+   "tour": "Chisinau 2 challenger",
+   "level": "Challenger",
+   "sex": "M",
+   "time": "--:--",
+   "p1": "Cunha V.",
+   "p2": "Ferreira R.",
+   "sets": [],
+   "tb": [],
+   "status": "scheduled",
+   "winner": null
+  },
+  {
+   "date": "2026-11-29",
+   "tour": "Chisinau 2 challenger",
+   "level": "Challenger",
+   "sex": "M",
+   "time": "--:--",
+   "p1": "Becker Fabricanti J.",
+   "p2": "Pereira Xavier J.",
+   "sets": [],
+   "tb": [],
+   "status": "scheduled",
+   "winner": null
+  },
+  {
+   "date": "2026-11-29",
+   "tour": "Chisinau 2 challenger",
+   "level": "Challenger",
+   "sex": "M",
+   "time": "--:--",
+   "p1": "Martins E.",
+   "p2": "Abe Hirai R.",
+   "sets": [],
+   "tb": [],
+   "status": "scheduled",
+   "winner": null
+  },
+  {
+   "date": "2026-11-29",
+   "tour": "Chisinau 2 challenger",
+   "level": "Challenger",
+   "sex": "M",
+   "time": "--:--",
+   "p1": "Bruno A.",
+   "p2": "Rodrigues B.",
+   "sets": [],
+   "tb": [],
+   "status": "scheduled",
+   "winner": null
+  },
+  {
+   "date": "2026-11-29",
+   "tour": "Chisinau 2 challenger",
+   "level": "Challenger",
+   "sex": "M",
+   "time": "--:--",
+   "p1": "Hernandez J.",
+   "p2": "Guarita A.",
+   "sets": [],
+   "tb": [],
+   "status": "scheduled",
+   "winner": null
+  },
+  {
+   "date": "2026-11-29",
+   "tour": "Chisinau 2 challenger",
+   "level": "Challenger",
+   "sex": "M",
+   "time": "--:--",
+   "p1": "Fortes E.",
+   "p2": "Luna T.",
+   "sets": [],
+   "tb": [],
+   "status": "scheduled",
+   "winner": null
+  },
+  {
+   "date": "2026-11-29",
+   "tour": "Chisinau 2 challenger",
+   "level": "Challenger",
+   "sex": "M",
+   "time": "--:--",
+   "p1": "Napoli da Silveira M.",
+   "p2": "Amaral R.",
+   "sets": [],
+   "tb": [],
+   "status": "scheduled",
+   "winner": null
+  },
+  {
+   "date": "2026-11-29",
+   "tour": "Chisinau 2 challenger",
+   "level": "Challenger",
+   "sex": "M",
+   "time": "--:--",
+   "p1": "Iannoni M.",
+   "p2": "Rodrigues L.",
+   "sets": [],
+   "tb": [],
+   "status": "scheduled",
+   "winner": null
+  },
+  {
+   "date": "2026-11-29",
+   "tour": "Chisinau 2 challenger",
+   "level": "Challenger",
+   "sex": "M",
+   "time": "--:--",
+   "p1": "Carvalho G.",
+   "p2": "Castan Moscatto L.",
+   "sets": [],
+   "tb": [],
+   "status": "scheduled",
+   "winner": null
+  },
+  {
+   "date": "2026-11-29",
+   "tour": "Chisinau 2 challenger",
+   "level": "Challenger",
+   "sex": "M",
+   "time": "--:--",
+   "p1": "Bozzini Pisani M.",
+   "p2": "Batagin G.",
+   "sets": [],
+   "tb": [],
+   "status": "scheduled",
+   "winner": null
+  },
+  {
+   "date": "2026-11-29",
+   "tour": "Chisinau 2 challenger",
+   "level": "Challenger",
+   "sex": "M",
+   "time": "--:--",
+   "p1": "Dorokhov I.",
+   "p2": "Asaba A.",
+   "sets": [],
+   "tb": [],
+   "status": "scheduled",
+   "winner": null
+  },
+  {
+   "date": "2026-11-29",
+   "tour": "Chisinau 2 challenger",
+   "level": "Challenger",
+   "sex": "M",
+   "time": "--:--",
+   "p1": "Tylek P.",
+   "p2": "Lutkovskii R.",
+   "sets": [],
+   "tb": [],
+   "status": "scheduled",
+   "winner": null
+  },
+  {
+   "date": "2026-11-29",
+   "tour": "Chisinau 2 challenger",
+   "level": "Challenger",
+   "sex": "M",
+   "time": "--:--",
+   "p1": "Bajurko A.",
+   "p2": "Khan M.",
+   "sets": [],
+   "tb": [],
+   "status": "scheduled",
+   "winner": null
+  },
+  {
+   "date": "2026-11-29",
+   "tour": "Chisinau 2 challenger",
+   "level": "Challenger",
+   "sex": "M",
+   "time": "--:--",
+   "p1": "Palumbo E.",
+   "p2": "Abde Celis J.",
+   "sets": [],
+   "tb": [],
+   "status": "scheduled",
+   "winner": null
+  },
+  {
+   "date": "2026-11-29",
+   "tour": "Chisinau 2 challenger",
+   "level": "Challenger",
+   "sex": "M",
+   "time": "--:--",
+   "p1": "Crousillat M.",
+   "p2": "Nogueira M.",
+   "sets": [],
+   "tb": [],
+   "status": "scheduled",
+   "winner": null
+  },
+  {
+   "date": "2026-11-29",
+   "tour": "Chisinau 2 challenger",
+   "level": "Challenger",
+   "sex": "M",
+   "time": "--:--",
+   "p1": "Rodriguez J.",
+   "p2": "Baquero M.",
+   "sets": [],
+   "tb": [],
+   "status": "scheduled",
+   "winner": null
+  },
+  {
+   "date": "2026-11-29",
+   "tour": "Chisinau 2 challenger",
+   "level": "Challenger",
+   "sex": "M",
+   "time": "--:--",
+   "p1": "Velasquez D.",
+   "p2": "Mejia Deza V.",
+   "sets": [],
+   "tb": [],
+   "status": "scheduled",
+   "winner": null
+  },
+  {
+   "date": "2026-11-29",
+   "tour": "Chisinau 2 challenger",
+   "level": "Challenger",
+   "sex": "M",
+   "time": "--:--",
+   "p1": "Zimmermann T.",
+   "p2": "Perrone Custodio H.",
+   "sets": [],
+   "tb": [],
+   "status": "scheduled",
+   "winner": null
+  },
+  {
+   "date": "2026-11-29",
+   "tour": "Chisinau 2 challenger",
+   "level": "Challenger",
+   "sex": "M",
+   "time": "--:--",
+   "p1": "Barros Corredor N.",
+   "p2": "Aguirre G.",
+   "sets": [],
+   "tb": [],
+   "status": "scheduled",
+   "winner": null
+  },
+  {
+   "date": "2026-11-29",
+   "tour": "Chisinau 2 challenger",
+   "level": "Challenger",
+   "sex": "M",
+   "time": "--:--",
+   "p1": "Monge Espinosa R.",
+   "p2": "Ramos Vasquez J.",
+   "sets": [],
+   "tb": [],
+   "status": "scheduled",
+   "winner": null
+  },
+  {
+   "date": "2026-11-29",
+   "tour": "Chisinau 2 challenger",
+   "level": "Challenger",
+   "sex": "M",
+   "time": "--:--",
+   "p1": "Sabina J.",
+   "p2": "Vargas P.",
+   "sets": [],
+   "tb": [],
+   "status": "scheduled",
+   "winner": null
+  },
+  {
+   "date": "2026-11-29",
+   "tour": "Chisinau 2 challenger",
+   "level": "Challenger",
+   "sex": "M",
+   "time": "--:--",
+   "p1": "Duran D.",
+   "p2": "Davila Blotte F.",
+   "sets": [],
+   "tb": [],
+   "status": "scheduled",
+   "winner": null
+  },
+  {
+   "date": "2026-11-29",
+   "tour": "Chisinau 2 challenger",
+   "level": "Challenger",
+   "sex": "M",
+   "time": "--:--",
+   "p1": "Paucar Yabar M.",
+   "p2": "Kuong Botto G.",
+   "sets": [],
+   "tb": [],
+   "status": "scheduled",
+   "winner": null
+  },
+  {
+   "date": "2026-11-29",
+   "tour": "Chisinau 2 challenger",
+   "level": "Challenger",
+   "sex": "M",
+   "time": "--:--",
+   "p1": "Hartley Loayza R.",
+   "p2": "Jardim Nogueira J.",
+   "sets": [],
+   "tb": [],
+   "status": "scheduled",
+   "winner": null
+  },
+  {
+   "date": "2026-11-29",
+   "tour": "Chisinau 2 challenger",
+   "level": "Challenger",
+   "sex": "M",
+   "time": "--:--",
+   "p1": "Campbell Perez L.",
+   "p2": "Leon D.",
+   "sets": [],
+   "tb": [],
+   "status": "scheduled",
+   "winner": null
+  },
+  {
+   "date": "2026-11-29",
+   "tour": "Chisinau 2 challenger",
+   "level": "Challenger",
+   "sex": "M",
+   "time": "--:--",
+   "p1": "Lombisano J.",
+   "p2": "Monges S.",
+   "sets": [],
+   "tb": [],
+   "status": "scheduled",
+   "winner": null
+  },
+  {
+   "date": "2026-11-29",
+   "tour": "Chisinau 2 challenger",
+   "level": "Challenger",
+   "sex": "M",
+   "time": "--:--",
+   "p1": "Cassan M.",
+   "p2": "Drapeau L.",
+   "sets": [],
+   "tb": [],
+   "status": "scheduled",
+   "winner": null
+  },
+  {
+   "date": "2026-11-29",
+   "tour": "Chisinau 2 challenger",
+   "level": "Challenger",
+   "sex": "M",
+   "time": "--:--",
+   "p1": "Chappuis S.",
+   "p2": "Herrera Barreda J.",
+   "sets": [],
+   "tb": [],
+   "status": "scheduled",
+   "winner": null
+  },
+  {
+   "date": "2026-11-29",
+   "tour": "Chisinau 2 challenger",
+   "level": "Challenger",
+   "sex": "M",
+   "time": "--:--",
+   "p1": "Elaez Miranda R.",
+   "p2": "Hernando N.",
+   "sets": [],
+   "tb": [],
+   "status": "scheduled",
+   "winner": null
+  },
+  {
+   "date": "2026-11-29",
+   "tour": "Chisinau 2 challenger",
+   "level": "Challenger",
+   "sex": "M",
+   "time": "--:--",
+   "p1": "Lawrence J.",
+   "p2": "Bechtlufft Cardoso M.",
+   "sets": [],
+   "tb": [],
+   "status": "scheduled",
+   "winner": null
+  },
+  {
+   "date": "2026-11-29",
+   "tour": "Chisinau 2 challenger",
+   "level": "Challenger",
+   "sex": "M",
+   "time": "--:--",
+   "p1": "Matta A.",
+   "p2": "Lawrence Jr. J.",
+   "sets": [],
+   "tb": [],
+   "status": "scheduled",
+   "winner": null
+  },
+  {
+   "date": "2026-11-29",
+   "tour": "Chisinau 2 challenger",
+   "level": "Challenger",
+   "sex": "M",
+   "time": "--:--",
+   "p1": "Kawada K.",
+   "p2": "Hernandez Vargas J.",
+   "sets": [],
+   "tb": [],
+   "status": "scheduled",
+   "winner": null
+  },
+  {
+   "date": "2026-11-29",
+   "tour": "Chisinau 2 challenger",
+   "level": "Challenger",
+   "sex": "M",
+   "time": "--:--",
+   "p1": "Rao A.",
+   "p2": "Carpi F.",
+   "sets": [],
+   "tb": [],
+   "status": "scheduled",
+   "winner": null
+  },
+  {
+   "date": "2026-11-29",
+   "tour": "Chisinau 2 challenger",
+   "level": "Challenger",
+   "sex": "M",
+   "time": "--:--",
+   "p1": "Dubitzky N.",
+   "p2": "Pillani T.",
+   "sets": [],
+   "tb": [],
+   "status": "scheduled",
+   "winner": null
+  },
+  {
+   "date": "2026-11-29",
+   "tour": "Chisinau 2 challenger",
+   "level": "Challenger",
+   "sex": "M",
+   "time": "--:--",
+   "p1": "Perlov F.",
+   "p2": "Ciancaglini Rivera N.",
+   "sets": [],
+   "tb": [],
+   "status": "scheduled",
+   "winner": null
+  },
+  {
+   "date": "2026-11-29",
+   "tour": "Chisinau 2 challenger",
+   "level": "Challenger",
+   "sex": "M",
+   "time": "--:--",
+   "p1": "Paz Ortiz E.",
+   "p2": "Gialleonardo J.",
+   "sets": [],
+   "tb": [],
+   "status": "scheduled",
+   "winner": null
+  },
+  {
+   "date": "2026-11-29",
+   "tour": "Chisinau 2 challenger",
+   "level": "Challenger",
+   "sex": "M",
+   "time": "--:--",
+   "p1": "Eldin R.",
+   "p2": "Torasso T.",
+   "sets": [],
+   "tb": [],
+   "status": "scheduled",
+   "winner": null
+  },
+  {
+   "date": "2026-11-29",
+   "tour": "Chisinau 2 challenger",
+   "level": "Challenger",
+   "sex": "M",
+   "time": "--:--",
+   "p1": "Rivero Villena M.",
+   "p2": "Phillips J.",
+   "sets": [],
+   "tb": [],
+   "status": "scheduled",
+   "winner": null
+  },
+  {
+   "date": "2026-11-29",
+   "tour": "Chisinau 2 challenger",
+   "level": "Challenger",
+   "sex": "M",
+   "time": "--:--",
+   "p1": "Goncalves Franca L.",
+   "p2": "Bobiere Rivero A.",
+   "sets": [],
+   "tb": [],
+   "status": "scheduled",
+   "winner": null
+  },
+  {
+   "date": "2026-11-29",
+   "tour": "Chisinau 2 challenger",
+   "level": "Challenger",
+   "sex": "M",
+   "time": "--:--",
+   "p1": "Faigenbaum F.",
+   "p2": "Borda J.",
+   "sets": [],
+   "tb": [],
+   "status": "scheduled",
+   "winner": null
+  },
+  {
+   "date": "2026-11-29",
+   "tour": "Chisinau 2 challenger",
+   "level": "Challenger",
+   "sex": "M",
+   "time": "--:--",
+   "p1": "Ikeda Y.",
+   "p2": "Cozens C.",
+   "sets": [],
+   "tb": [],
+   "status": "scheduled",
+   "winner": null
+  },
+  {
+   "date": "2026-11-29",
+   "tour": "Chisinau 2 challenger",
+   "level": "Challenger",
+   "sex": "M",
+   "time": "--:--",
+   "p1": "Dellien I.",
+   "p2": "Achurra Correa L.",
+   "sets": [],
+   "tb": [],
+   "status": "scheduled",
+   "winner": null
+  },
+  {
+   "date": "2026-11-29",
+   "tour": "Chisinau 2 challenger",
+   "level": "Challenger",
+   "sex": "M",
+   "time": "--:--",
+   "p1": "Brom A.",
+   "p2": "Tovo Tironi B.",
+   "sets": [],
+   "tb": [],
+   "status": "scheduled",
+   "winner": null
+  },
+  {
+   "date": "2026-11-29",
+   "tour": "Chisinau 2 challenger",
+   "level": "Challenger",
+   "sex": "M",
+   "time": "--:--",
+   "p1": "Iniguez Calderon D.",
+   "p2": "Amarilla R.",
+   "sets": [],
+   "tb": [],
+   "status": "scheduled",
+   "winner": null
+  },
+  {
+   "date": "2026-11-29",
+   "tour": "Chisinau 2 challenger",
+   "level": "Challenger",
+   "sex": "M",
+   "time": "--:--",
+   "p1": "Blanchar A.",
+   "p2": "Gomez A.",
+   "sets": [],
+   "tb": [],
+   "status": "scheduled",
+   "winner": null
+  },
+  {
+   "date": "2026-11-29",
+   "tour": "Chisinau 2 challenger",
+   "level": "Challenger",
+   "sex": "M",
+   "time": "--:--",
+   "p1": "Ansaldi J.",
+   "p2": "Dapas I.",
+   "sets": [],
+   "tb": [],
+   "status": "scheduled",
+   "winner": null
+  },
+  {
+   "date": "2026-11-29",
+   "tour": "Chisinau 2 challenger",
+   "level": "Challenger",
+   "sex": "M",
+   "time": "--:--",
+   "p1": "Correa Beguerie L.",
+   "p2": "Ferrer Hernandez S.",
+   "sets": [],
+   "tb": [],
+   "status": "scheduled",
+   "winner": null
+  },
+  {
+   "date": "2026-11-29",
+   "tour": "Chisinau 2 challenger",
+   "level": "Challenger",
+   "sex": "M",
+   "time": "--:--",
+   "p1": "Donoso N.",
+   "p2": "Van Aken N.",
+   "sets": [],
+   "tb": [],
+   "status": "scheduled",
+   "winner": null
+  },
+  {
+   "date": "2026-11-29",
+   "tour": "Chisinau 2 challenger",
+   "level": "Challenger",
+   "sex": "M",
+   "time": "--:--",
+   "p1": "Liborio P.",
+   "p2": "Condori Nieves J.",
+   "sets": [],
+   "tb": [],
+   "status": "scheduled",
+   "winner": null
+  },
+  {
+   "date": "2026-11-29",
+   "tour": "Chisinau 2 challenger",
+   "level": "Challenger",
+   "sex": "M",
+   "time": "--:--",
+   "p1": "Trigo L.",
+   "p2": "Pinho G.",
+   "sets": [],
+   "tb": [],
+   "status": "scheduled",
+   "winner": null
+  },
+  {
+   "date": "2026-11-29",
+   "tour": "Chisinau 2 challenger",
+   "level": "Challenger",
+   "sex": "M",
+   "time": "--:--",
+   "p1": "Suresh D.",
+   "p2": "Rizwan M.",
+   "sets": [
+    [
+     6,
+     0
+    ],
+    [
+     6,
+     2
+    ]
+   ],
+   "tb": [
+    null,
+    null
+   ],
+   "status": "finished",
+   "winner": "Suresh D."
+  },
+  {
+   "date": "2026-11-29",
+   "tour": "Chisinau 2 challenger",
+   "level": "Challenger",
+   "sex": "M",
+   "time": "--:--",
+   "p1": "Asaba A.",
+   "p2": "Zielinski N.",
+   "sets": [
+    [
+     6,
+     1
+    ],
+    [
+     6,
+     0
+    ]
+   ],
+   "tb": [
+    null,
+    null
+   ],
+   "status": "finished",
+   "winner": "Asaba A."
+  },
+  {
+   "date": "2026-11-29",
+   "tour": "Chisinau 2 challenger",
+   "level": "Challenger",
+   "sex": "M",
+   "time": "--:--",
+   "p1": "Tylek P.",
+   "p2": "Mintz Z.",
+   "sets": [
+    [
+     6,
+     2
+    ],
+    [
+     6,
+     1
+    ]
+   ],
+   "tb": [
+    null,
+    null
+   ],
+   "status": "finished",
+   "winner": "Tylek P."
+  },
+  {
+   "date": "2026-11-29",
+   "tour": "Chisinau 2 challenger",
+   "level": "Challenger",
+   "sex": "M",
+   "time": "--:--",
+   "p1": "Bajurko A.",
+   "p2": "Ecker E.",
+   "sets": [
+    [
+     6,
+     2
+    ],
+    [
+     6,
+     3
+    ]
+   ],
+   "tb": [
+    null,
+    null
+   ],
+   "status": "finished",
+   "winner": "Bajurko A."
+  },
+  {
+   "date": "2026-11-29",
+   "tour": "Chisinau 2 challenger",
+   "level": "Challenger",
+   "sex": "M",
+   "time": "16:30",
+   "p1": "Augenti D.",
+   "p2": "Minor G.",
+   "sets": [],
+   "tb": [],
+   "status": "scheduled",
+   "winner": null
+  },
+  {
+   "date": "2026-11-29",
+   "tour": "Chisinau 2 challenger",
+   "level": "Challenger",
+   "sex": "M",
+   "time": "17:30",
+   "p1": "Rossi D.",
+   "p2": "Minor K.",
    "sets": [],
    "tb": [],
    "status": "scheduled",
@@ -5877,52 +7543,100 @@
    "tour": "Hersonissos 7 challenger",
    "level": "Challenger",
    "sex": "M",
-   "time": "09:00Live streams1xBetbet365BetVictor",
+   "time": "09:05",
    "p1": "Cizek J. (6)",
    "p2": "Kalaitzis V.",
-   "sets": [],
-   "tb": [],
-   "status": "scheduled",
-   "winner": null
+   "sets": [
+    [
+     6,
+     2
+    ],
+    [
+     6,
+     0
+    ]
+   ],
+   "tb": [
+    null,
+    null
+   ],
+   "status": "finished",
+   "winner": "Cizek J. (6)"
   },
   {
    "date": "2026-11-29",
    "tour": "Hersonissos 7 challenger",
    "level": "Challenger",
    "sex": "M",
-   "time": "09:00",
-   "p1": "Jones A.",
-   "p2": "Markov V. (9)",
-   "sets": [],
-   "tb": [],
-   "status": "scheduled",
-   "winner": null
+   "time": "09:05",
+   "p1": "Markov V. (9)",
+   "p2": "Jones A.",
+   "sets": [
+    [
+     6,
+     3
+    ],
+    [
+     6,
+     2
+    ]
+   ],
+   "tb": [
+    null,
+    null
+   ],
+   "status": "finished",
+   "winner": "Markov V. (9)"
   },
   {
    "date": "2026-11-29",
    "tour": "Hersonissos 7 challenger",
    "level": "Challenger",
    "sex": "M",
-   "time": "10:30Live streams1xBetbet365",
+   "time": "09:05",
+   "p1": "Kountourakis I. (10)",
+   "p2": "Chatziavraam N.",
+   "sets": [
+    [
+     7,
+     6
+    ],
+    [
+     6,
+     3
+    ]
+   ],
+   "tb": [
+    4,
+    null
+   ],
+   "status": "finished",
+   "winner": "Kountourakis I. (10)"
+  },
+  {
+   "date": "2026-11-29",
+   "tour": "Hersonissos 7 challenger",
+   "level": "Challenger",
+   "sex": "M",
+   "time": "10:20",
    "p1": "Lopez Morillo I. (1)",
    "p2": "Mitalas G.",
-   "sets": [],
-   "tb": [],
-   "status": "scheduled",
-   "winner": null
-  },
-  {
-   "date": "2026-11-29",
-   "tour": "Hersonissos 7 challenger",
-   "level": "Challenger",
-   "sex": "M",
-   "time": "10:30Live streams1xBetbet365BetVictor",
-   "p1": "Kypriotis E.",
-   "p2": "Bilardo J. (8)",
-   "sets": [],
-   "tb": [],
-   "status": "scheduled",
-   "winner": null
+   "sets": [
+    [
+     6,
+     2
+    ],
+    [
+     6,
+     2
+    ]
+   ],
+   "tb": [
+    null,
+    null
+   ],
+   "status": "finished",
+   "winner": "Lopez Morillo I. (1)"
   },
   {
    "date": "2026-11-29",
@@ -5942,59 +7656,32 @@
    "tour": "Hersonissos 7 challenger",
    "level": "Challenger",
    "sex": "M",
-   "time": "10:30Live streams1xBetbet365BetVictor",
+   "time": "11:00",
    "p1": "Castagnola L. (5)",
    "p2": "Kajin K.",
-   "sets": [],
-   "tb": [],
-   "status": "scheduled",
-   "winner": null
+   "sets": [
+    [
+     6,
+     1
+    ],
+    [
+     6,
+     3
+    ]
+   ],
+   "tb": [
+    null,
+    null
+   ],
+   "status": "finished",
+   "winner": "Castagnola L. (5)"
   },
   {
    "date": "2026-11-29",
    "tour": "Hersonissos 7 challenger",
    "level": "Challenger",
    "sex": "M",
-   "time": "12:00Live streams1xBetbet365BetVictor",
-   "p1": "Pietri B. (2)",
-   "p2": "Schinas S.",
-   "sets": [],
-   "tb": [],
-   "status": "scheduled",
-   "winner": null
-  },
-  {
-   "date": "2026-11-29",
-   "tour": "Hersonissos 7 challenger",
-   "level": "Challenger",
-   "sex": "M",
-   "time": "12:00Live streams1xBetbet365BetVictor",
-   "p1": "Raquillet L. (3)",
-   "p2": "Whitehouse M.",
-   "sets": [],
-   "tb": [],
-   "status": "scheduled",
-   "winner": null
-  },
-  {
-   "date": "2026-11-29",
-   "tour": "Hersonissos 7 challenger",
-   "level": "Challenger",
-   "sex": "M",
-   "time": "12:00Live streams1xBetbet365BetVictor",
-   "p1": "Jones M. (4)",
-   "p2": "Tarrio Ponte A.",
-   "sets": [],
-   "tb": [],
-   "status": "scheduled",
-   "winner": null
-  },
-  {
-   "date": "2026-11-29",
-   "tour": "Hersonissos 7 challenger",
-   "level": "Challenger",
-   "sex": "M",
-   "time": "12:00Live streams1xBetbet365BetVictor",
+   "time": "11:50Live streams1xBetbet365BetVictor",
    "p1": "Volpi G.",
    "p2": "Fondriest M. (11)",
    "sets": [],
@@ -6007,7 +7694,59 @@
    "tour": "Hersonissos 7 challenger",
    "level": "Challenger",
    "sex": "M",
-   "time": "13:30",
+   "time": "12:30Live streams1xBetbet365BetVictor",
+   "p1": "Kypriotis E.",
+   "p2": "Bilardo J. (8)",
+   "sets": [],
+   "tb": [],
+   "status": "scheduled",
+   "winner": null
+  },
+  {
+   "date": "2026-11-29",
+   "tour": "Hersonissos 7 challenger",
+   "level": "Challenger",
+   "sex": "M",
+   "time": "12:45Live streams1xBetbet365BetVictor",
+   "p1": "Raquillet L. (3)",
+   "p2": "Whitehouse M.",
+   "sets": [],
+   "tb": [],
+   "status": "scheduled",
+   "winner": null
+  },
+  {
+   "date": "2026-11-29",
+   "tour": "Hersonissos 7 challenger",
+   "level": "Challenger",
+   "sex": "M",
+   "time": "13:00Live streams1xBetbet365BetVictor",
+   "p1": "Jones M. (4)",
+   "p2": "Tarrio Ponte A.",
+   "sets": [],
+   "tb": [],
+   "status": "scheduled",
+   "winner": null
+  },
+  {
+   "date": "2026-11-29",
+   "tour": "Hersonissos 7 challenger",
+   "level": "Challenger",
+   "sex": "M",
+   "time": "13:45Live streams1xBetbet365BetVictor",
+   "p1": "Pietri B. (2)",
+   "p2": "Schinas S.",
+   "sets": [],
+   "tb": [],
+   "status": "scheduled",
+   "winner": null
+  },
+  {
+   "date": "2026-11-29",
+   "tour": "Hersonissos 7 challenger",
+   "level": "Challenger",
+   "sex": "M",
+   "time": "15:15",
    "p1": "Uzhylovsky V.",
    "p2": "Pujol Navarro B. (12)",
    "sets": [],
@@ -6020,46 +7759,82 @@
    "tour": "Soma Bay 2 challenger",
    "level": "Challenger",
    "sex": "M",
-   "time": "10:00Live streamsBetVictor",
-   "p1": "Radovanovic T.",
-   "p2": "Manukyan V. (11)",
-   "sets": [],
-   "tb": [],
-   "status": "scheduled",
-   "winner": null
+   "time": "10:05",
+   "p1": "Manukyan V. (11)",
+   "p2": "Radovanovic T.",
+   "sets": [
+    [
+     6,
+     2
+    ],
+    [
+     6,
+     2
+    ]
+   ],
+   "tb": [
+    null,
+    null
+   ],
+   "status": "finished",
+   "winner": "Manukyan V. (11)"
   },
   {
    "date": "2026-11-29",
    "tour": "Soma Bay 2 challenger",
    "level": "Challenger",
    "sex": "M",
-   "time": "10:00Live streamsBetssonbet365BetVictor",
+   "time": "10:05",
+   "p1": "Marek W. (10)",
+   "p2": "Reilly F.",
+   "sets": [
+    [
+     6,
+     2
+    ],
+    [
+     6,
+     3
+    ]
+   ],
+   "tb": [
+    null,
+    null
+   ],
+   "status": "finished",
+   "winner": "Marek W. (10)"
+  },
+  {
+   "date": "2026-11-29",
+   "tour": "Soma Bay 2 challenger",
+   "level": "Challenger",
+   "sex": "M",
+   "time": "10:10",
    "p1": "Maute J. (4)",
    "p2": "Beaven J.",
-   "sets": [],
-   "tb": [],
-   "status": "scheduled",
-   "winner": null
+   "sets": [
+    [
+     6,
+     4
+    ],
+    [
+     6,
+     3
+    ]
+   ],
+   "tb": [
+    null,
+    null
+   ],
+   "status": "finished",
+   "winner": "Maute J. (4)"
   },
   {
    "date": "2026-11-29",
    "tour": "Soma Bay 2 challenger",
    "level": "Challenger",
    "sex": "M",
-   "time": "10:00Live streamsbet365BetVictorUnibet",
-   "p1": "Reilly F.",
-   "p2": "Marek W. (10)",
-   "sets": [],
-   "tb": [],
-   "status": "scheduled",
-   "winner": null
-  },
-  {
-   "date": "2026-11-29",
-   "tour": "Soma Bay 2 challenger",
-   "level": "Challenger",
-   "sex": "M",
-   "time": "11:30Live streamsbet365BetVictor",
+   "time": "11:40Live streamsbet365BetVictor1xBetUnibet",
    "p1": "Sciahbasi M. (3)",
    "p2": "Agostini S.",
    "sets": [],
@@ -6072,20 +7847,7 @@
    "tour": "Soma Bay 2 challenger",
    "level": "Challenger",
    "sex": "M",
-   "time": "11:30Live streamsbet365BetVictor",
-   "p1": "Zhukov M. (5)",
-   "p2": "Aunion P.",
-   "sets": [],
-   "tb": [],
-   "status": "scheduled",
-   "winner": null
-  },
-  {
-   "date": "2026-11-29",
-   "tour": "Soma Bay 2 challenger",
-   "level": "Challenger",
-   "sex": "M",
-   "time": "11:30Live streamsbet365BetVictor",
+   "time": "11:50Live streamsbet365BetVictor1xBetUnibet",
    "p1": "Garbero F.",
    "p2": "Hignett L. (12)",
    "sets": [],
@@ -6098,7 +7860,20 @@
    "tour": "Soma Bay 2 challenger",
    "level": "Challenger",
    "sex": "M",
-   "time": "13:00",
+   "time": "11:55Live streamsbet365BetVictorUnibet1xBet",
+   "p1": "Zhukov M. (5)",
+   "p2": "Aunion P.",
+   "sets": [],
+   "tb": [],
+   "status": "scheduled",
+   "winner": null
+  },
+  {
+   "date": "2026-11-29",
+   "tour": "Soma Bay 2 challenger",
+   "level": "Challenger",
+   "sex": "M",
+   "time": "13:15Live streamsUnibet",
    "p1": "Szymkowiak K. (2)",
    "p2": "Kirilov B.",
    "sets": [],
@@ -6111,20 +7886,7 @@
    "tour": "Soma Bay 2 challenger",
    "level": "Challenger",
    "sex": "M",
-   "time": "13:00Live streamsbet365BetVictor",
-   "p1": "Vasa I. (6)",
-   "p2": "Chekhov A.",
-   "sets": [],
-   "tb": [],
-   "status": "scheduled",
-   "winner": null
-  },
-  {
-   "date": "2026-11-29",
-   "tour": "Soma Bay 2 challenger",
-   "level": "Challenger",
-   "sex": "M",
-   "time": "13:00Live streamsbet365BetVictor",
+   "time": "13:15Live streamsbet365BetVictor1xBet",
    "p1": "Ehab M.",
    "p2": "Ibrahim K. (8)",
    "sets": [],
@@ -6137,7 +7899,20 @@
    "tour": "Soma Bay 2 challenger",
    "level": "Challenger",
    "sex": "M",
-   "time": "14:30Live streamsbet365BetVictor",
+   "time": "13:30Live streamsbet365BetVictor1xBet",
+   "p1": "Vasa I. (6)",
+   "p2": "Chekhov A.",
+   "sets": [],
+   "tb": [],
+   "status": "scheduled",
+   "winner": null
+  },
+  {
+   "date": "2026-11-29",
+   "tour": "Soma Bay 2 challenger",
+   "level": "Challenger",
+   "sex": "M",
+   "time": "14:45Live streamsbet365BetVictor1xBetUnibet",
    "p1": "Sharma A.",
    "p2": "Agafonov E. (7)",
    "sets": [],
@@ -6150,9 +7925,165 @@
    "tour": "Soma Bay 2 challenger",
    "level": "Challenger",
    "sex": "M",
-   "time": "14:30Live streamsbet365BetVictor",
+   "time": "15:00Live streamsbet365BetVictorUnibet1xBet",
    "p1": "Dal Zilio B.",
    "p2": "Papa C. (9)",
+   "sets": [],
+   "tb": [],
+   "status": "scheduled",
+   "winner": null
+  },
+  {
+   "date": "2026-11-29",
+   "tour": "Temuco challenger",
+   "level": "Challenger",
+   "sex": "M",
+   "time": "16:00Live streamsbet365",
+   "p1": "Barranco Cosano J. (1)",
+   "p2": "Cossu M.",
+   "sets": [],
+   "tb": [],
+   "status": "scheduled",
+   "winner": null
+  },
+  {
+   "date": "2026-11-29",
+   "tour": "Temuco challenger",
+   "level": "Challenger",
+   "sex": "M",
+   "time": "16:00Live streamsbet365",
+   "p1": "Ortiz Gamonal D.",
+   "p2": "Dreycopp I. (10)",
+   "sets": [],
+   "tb": [],
+   "status": "scheduled",
+   "winner": null
+  },
+  {
+   "date": "2026-11-29",
+   "tour": "Temuco challenger",
+   "level": "Challenger",
+   "sex": "M",
+   "time": "16:00Live streamsbet365",
+   "p1": "Galarraga M.",
+   "p2": "Arias B. (9)",
+   "sets": [],
+   "tb": [],
+   "status": "scheduled",
+   "winner": null
+  },
+  {
+   "date": "2026-11-29",
+   "tour": "Temuco challenger",
+   "level": "Challenger",
+   "sex": "M",
+   "time": "17:10",
+   "p1": "Leite W. (3)",
+   "p2": "Rebolledo Renjifo N.",
+   "sets": [],
+   "tb": [],
+   "status": "scheduled",
+   "winner": null
+  },
+  {
+   "date": "2026-11-29",
+   "tour": "Temuco challenger",
+   "level": "Challenger",
+   "sex": "M",
+   "time": "17:10",
+   "p1": "Martinez T. (4)",
+   "p2": "Vasquez Gehrke A.",
+   "sets": [],
+   "tb": [],
+   "status": "scheduled",
+   "winner": null
+  },
+  {
+   "date": "2026-11-29",
+   "tour": "Temuco challenger",
+   "level": "Challenger",
+   "sex": "M",
+   "time": "17:10",
+   "p1": "Olivero M.",
+   "p2": "Monferrer E. (7)",
+   "sets": [],
+   "tb": [],
+   "status": "scheduled",
+   "winner": null
+  },
+  {
+   "date": "2026-11-29",
+   "tour": "Temuco challenger",
+   "level": "Challenger",
+   "sex": "M",
+   "time": "19:00Live streamsbet365",
+   "p1": "Villalon N. (2)",
+   "p2": "Perez Mora B.",
+   "sets": [],
+   "tb": [],
+   "status": "scheduled",
+   "winner": null
+  },
+  {
+   "date": "2026-11-29",
+   "tour": "Temuco challenger",
+   "level": "Challenger",
+   "sex": "M",
+   "time": "19:00Live streamsbet365",
+   "p1": "Nefve A. (5)",
+   "p2": "Blando J.",
+   "sets": [],
+   "tb": [],
+   "status": "scheduled",
+   "winner": null
+  },
+  {
+   "date": "2026-11-29",
+   "tour": "Temuco challenger",
+   "level": "Challenger",
+   "sex": "M",
+   "time": "19:00Live streamsbet365",
+   "p1": "Carou I.",
+   "p2": "Fernandez Flores D. (11)",
+   "sets": [],
+   "tb": [],
+   "status": "scheduled",
+   "winner": null
+  },
+  {
+   "date": "2026-11-29",
+   "tour": "Temuco challenger",
+   "level": "Challenger",
+   "sex": "M",
+   "time": "20:30Live streamsbet365",
+   "p1": "Aguilar Cardozo F. (6)",
+   "p2": "Costa Goncalves V.",
+   "sets": [],
+   "tb": [],
+   "status": "scheduled",
+   "winner": null
+  },
+  {
+   "date": "2026-11-29",
+   "tour": "Temuco challenger",
+   "level": "Challenger",
+   "sex": "M",
+   "time": "20:30Live streamsbet365",
+   "p1": "Fradkin J.",
+   "p2": "Zeballos F. (8)",
+   "sets": [],
+   "tb": [],
+   "status": "scheduled",
+   "winner": null
+  },
+  {
+   "date": "2026-11-29",
+   "tour": "Temuco challenger",
+   "level": "Challenger",
+   "sex": "M",
+   "time": "20:30Live streamsbet365",
+   "p1": "Bataljin L.",
+   "p2": "Becerra Otarola I. (12)",
    "sets": [],
    "tb": [],
    "status": "scheduled",
@@ -6163,7 +8094,32 @@
    "tour": "Trnava challenger",
    "level": "Challenger",
    "sex": "M",
-   "time": "10:00Live streams1xBetbet365",
+   "time": "10:05",
+   "p1": "Simundza J. (4)",
+   "p2": "Hausberger G.",
+   "sets": [
+    [
+     6,
+     3
+    ],
+    [
+     7,
+     6
+    ]
+   ],
+   "tb": [
+    null,
+    4
+   ],
+   "status": "finished",
+   "winner": "Simundza J. (4)"
+  },
+  {
+   "date": "2026-11-29",
+   "tour": "Trnava challenger",
+   "level": "Challenger",
+   "sex": "M",
+   "time": "10:10Live streams1xBetbet365",
    "p1": "Fekete J.",
    "p2": "Bozemoj B. (11)",
    "sets": [],
@@ -6176,61 +8132,9 @@
    "tour": "Trnava challenger",
    "level": "Challenger",
    "sex": "M",
-   "time": "10:00Live streams1xBetbet365",
-   "p1": "Simundza J. (4)",
-   "p2": "Hausberger G.",
-   "sets": [],
-   "tb": [],
-   "status": "scheduled",
-   "winner": null
-  },
-  {
-   "date": "2026-11-29",
-   "tour": "Trnava challenger",
-   "level": "Challenger",
-   "sex": "M",
-   "time": "11:30Live streamsbet3651xBet",
-   "p1": "Young G. (1)",
-   "p2": "Blazka D.",
-   "sets": [],
-   "tb": [],
-   "status": "scheduled",
-   "winner": null
-  },
-  {
-   "date": "2026-11-29",
-   "tour": "Trnava challenger",
-   "level": "Challenger",
-   "sex": "M",
-   "time": "11:30Live streams1xBetbet365",
+   "time": "11:45Live streams1xBetbet365",
    "p1": "Pel S.",
    "p2": "Vrbensky M. (7)",
-   "sets": [],
-   "tb": [],
-   "status": "scheduled",
-   "winner": null
-  },
-  {
-   "date": "2026-11-29",
-   "tour": "Trnava challenger",
-   "level": "Challenger",
-   "sex": "M",
-   "time": "13:00Live streams1xBetbet365",
-   "p1": "Kisantal B.",
-   "p2": "Recek D. (9)",
-   "sets": [],
-   "tb": [],
-   "status": "scheduled",
-   "winner": null
-  },
-  {
-   "date": "2026-11-29",
-   "tour": "Trnava challenger",
-   "level": "Challenger",
-   "sex": "M",
-   "time": "13:00",
-   "p1": "Borisiouk M. (5)",
-   "p2": "Krajcovic T.",
    "sets": [],
    "tb": [],
    "status": "scheduled",
@@ -6254,9 +8158,9 @@
    "tour": "Trnava challenger",
    "level": "Challenger",
    "sex": "M",
-   "time": "14:30Live streams1xBetbet365",
-   "p1": "Paldanius O. (2)",
-   "p2": "Poritskyy A.",
+   "time": "13:15Live streamsbet3651xBet",
+   "p1": "Young G. (1)",
+   "p2": "Blazka D.",
    "sets": [],
    "tb": [],
    "status": "scheduled",
@@ -6267,9 +8171,22 @@
    "tour": "Trnava challenger",
    "level": "Challenger",
    "sex": "M",
-   "time": "14:30",
-   "p1": "Molchanov D.",
-   "p2": "Juszczak P. (12)",
+   "time": "13:30Live streams1xBetbet365",
+   "p1": "Kisantal B.",
+   "p2": "Recek D. (9)",
+   "sets": [],
+   "tb": [],
+   "status": "scheduled",
+   "winner": null
+  },
+  {
+   "date": "2026-11-29",
+   "tour": "Trnava challenger",
+   "level": "Challenger",
+   "sex": "M",
+   "time": "13:30",
+   "p1": "Borisiouk M. (5)",
+   "p2": "Krajcovic T.",
    "sets": [],
    "tb": [],
    "status": "scheduled",
@@ -6293,9 +8210,9 @@
    "tour": "Trnava challenger",
    "level": "Challenger",
    "sex": "M",
-   "time": "16:00Live streams1xBetbet365",
-   "p1": "Sperle J. (3)",
-   "p2": "Ambarzumjan E.",
+   "time": "15:00Live streams1xBetbet365",
+   "p1": "Paldanius O. (2)",
+   "p2": "Poritskyy A.",
    "sets": [],
    "tb": [],
    "status": "scheduled",
@@ -6316,10 +8233,36 @@
   },
   {
    "date": "2026-11-29",
+   "tour": "Trnava challenger",
+   "level": "Challenger",
+   "sex": "M",
+   "time": "16:15Live streams1xBetbet365",
+   "p1": "Sperle J. (3)",
+   "p2": "Ambarzumjan E.",
+   "sets": [],
+   "tb": [],
+   "status": "scheduled",
+   "winner": null
+  },
+  {
+   "date": "2026-11-29",
+   "tour": "Trnava challenger",
+   "level": "Challenger",
+   "sex": "M",
+   "time": "17:45Live streams1xBet",
+   "p1": "Molchanov D.",
+   "p2": "Juszczak P. (12)",
+   "sets": [],
+   "tb": [],
+   "status": "scheduled",
+   "winner": null
+  },
+  {
+   "date": "2026-11-29",
    "tour": "Buenos Aires WTA",
    "level": "Main tour",
    "sex": "W",
-   "time": "17:00Live streams1xBet",
+   "time": "17:00Live streams1xBetbet365Unibet",
    "p1": "Erjavec V. (8)",
    "p2": "Maristany Zuleta De Reales G. (6)",
    "sets": [],
@@ -6332,7 +8275,7 @@
    "tour": "Florianopolis 3 ITF",
    "level": "ITF",
    "sex": "W",
-   "time": "15:00Live streams1xBet",
+   "time": "15:00Live streams1xBetbet365",
    "p1": "Strakhova V.",
    "p2": "Roura Llaverias R.",
    "sets": [],
@@ -6345,7 +8288,7 @@
    "tour": "Trnava 8 ITF",
    "level": "ITF",
    "sex": "W",
-   "time": "11:00Live streamsbet3651xBet",
+   "time": "11:10Live streamsbet3651xBet",
    "p1": "Yaneva E. (1)",
    "p2": "Lamens S. (5)",
    "sets": [],
@@ -6358,9 +8301,34 @@
    "tour": "Heraklion 12 ITF",
    "level": "ITF",
    "sex": "W",
-   "time": "08:30Live streamsbet3651xBet",
+   "time": "08:40",
    "p1": "Matoula M. (1)",
    "p2": "Dorofeeva-Rybas F.",
+   "sets": [
+    [
+     6,
+     4
+    ],
+    [
+     6,
+     3
+    ]
+   ],
+   "tb": [
+    null,
+    null
+   ],
+   "status": "finished",
+   "winner": "Matoula M. (1)"
+  },
+  {
+   "date": "2026-11-29",
+   "tour": "UTR Pro Tennis Series 5",
+   "level": "UTR",
+   "sex": "W",
+   "time": "08:30",
+   "p1": "Hejtmanek A.",
+   "p2": "Zrnic V.",
    "sets": [],
    "tb": [],
    "status": "scheduled",
@@ -6372,8 +8340,8 @@
    "level": "UTR",
    "sex": "W",
    "time": "09:00",
-   "p1": "Gaillard D.",
-   "p2": "Avdeeva V.",
+   "p1": "Olariu A.",
+   "p2": "Liu M.",
    "sets": [],
    "tb": [],
    "status": "scheduled",
@@ -6384,7 +8352,71 @@
    "tour": "UTR Pro Tennis Series 5",
    "level": "UTR",
    "sex": "W",
-   "time": "10:15",
+   "time": "09:00",
+   "p1": "Ordonez Anduiza P.",
+   "p2": "Martellenghi E.",
+   "sets": [],
+   "tb": [],
+   "status": "scheduled",
+   "winner": null
+  },
+  {
+   "date": "2026-11-29",
+   "tour": "UTR Pro Tennis Series 5",
+   "level": "UTR",
+   "sex": "W",
+   "time": "09:00",
+   "p1": "Avdeeva V.",
+   "p2": "Gaillard D.",
+   "sets": [
+    [
+     6,
+     2
+    ],
+    [
+     6,
+     3
+    ]
+   ],
+   "tb": [
+    null,
+    null
+   ],
+   "status": "finished",
+   "winner": "Avdeeva V."
+  },
+  {
+   "date": "2026-11-29",
+   "tour": "UTR Pro Tennis Series 5",
+   "level": "UTR",
+   "sex": "W",
+   "time": "09:45",
+   "p1": "Hradecka L.",
+   "p2": "Matouskova B.",
+   "sets": [],
+   "tb": [],
+   "status": "scheduled",
+   "winner": null
+  },
+  {
+   "date": "2026-11-29",
+   "tour": "UTR Pro Tennis Series 5",
+   "level": "UTR",
+   "sex": "W",
+   "time": "10:50",
+   "p1": "Sanchez Bronzetti V.",
+   "p2": "Font J.",
+   "sets": [],
+   "tb": [],
+   "status": "scheduled",
+   "winner": null
+  },
+  {
+   "date": "2026-11-29",
+   "tour": "UTR Pro Tennis Series 5",
+   "level": "UTR",
+   "sex": "W",
+   "time": "10:55",
    "p1": "Kruijer N.",
    "p2": "Lopez Alcaraz E.",
    "sets": [],
@@ -6397,7 +8429,7 @@
    "tour": "UTR Pro Tennis Series 5",
    "level": "UTR",
    "sex": "W",
-   "time": "10:15",
+   "time": "11:10",
    "p1": "Vargova V.",
    "p2": "Terziyska J.",
    "sets": [],
@@ -6410,7 +8442,20 @@
    "tour": "UTR Pro Tennis Series 5",
    "level": "UTR",
    "sex": "W",
-   "time": "11:00",
+   "time": "11:40",
+   "p1": "Franchi F.",
+   "p2": "Svatikova L.",
+   "sets": [],
+   "tb": [],
+   "status": "scheduled",
+   "winner": null
+  },
+  {
+   "date": "2026-11-29",
+   "tour": "UTR Pro Tennis Series 5",
+   "level": "UTR",
+   "sex": "W",
+   "time": "12:15",
    "p1": "Skapets A.",
    "p2": "Freigassner V.",
    "sets": [],
@@ -6423,65 +8468,135 @@
    "tour": "Antalya 35 ITF",
    "level": "ITF",
    "sex": "W",
-   "time": "08:00Live streams1xBet",
+   "time": "08:00",
    "p1": "Amiraghyan A.",
    "p2": "Petkovic A. (4)",
-   "sets": [],
-   "tb": [],
-   "status": "scheduled",
-   "winner": null
+   "sets": [
+    [
+     6,
+     3
+    ],
+    [
+     4,
+     6
+    ],
+    [
+     6,
+     1
+    ]
+   ],
+   "tb": [
+    null,
+    null,
+    null
+   ],
+   "status": "finished",
+   "winner": "Amiraghyan A."
   },
   {
    "date": "2026-11-29",
    "tour": "Kolkata ITF",
    "level": "ITF",
    "sex": "W",
-   "time": "05:00Live streams1xBet",
+   "time": "05:00",
    "p1": "Nugroho P. (1)",
    "p2": "Dipakbhai Kanabar J.",
-   "sets": [],
-   "tb": [],
-   "status": "scheduled",
-   "winner": null
+   "sets": [
+    [
+     6,
+     3
+    ],
+    [
+     6,
+     1
+    ]
+   ],
+   "tb": [
+    null,
+    null
+   ],
+   "status": "finished",
+   "winner": "Nugroho P. (1)"
   },
   {
    "date": "2026-11-29",
    "tour": "Lousada ITF",
    "level": "ITF",
    "sex": "W",
-   "time": "11:00Live streams1xBet",
-   "p1": "Adeshina E. (1)",
-   "p2": "Tomase E.",
-   "sets": [],
-   "tb": [],
-   "status": "scheduled",
-   "winner": null
+   "time": "11:00",
+   "p1": "Tomase E.",
+   "p2": "Adeshina E. (1)",
+   "sets": [
+    [
+     6,
+     3
+    ],
+    [
+     2,
+     0
+    ]
+   ],
+   "tb": [
+    null,
+    null
+   ],
+   "status": "finished",
+   "winner": "Tomase E."
   },
   {
    "date": "2026-11-29",
    "tour": "Monastir 60 ITF",
    "level": "ITF",
    "sex": "W",
-   "time": "10:00Live streams1xBet",
+   "time": "10:00",
    "p1": "Taraba Wallberg N. (1)",
    "p2": "Choi S.",
-   "sets": [],
-   "tb": [],
-   "status": "scheduled",
-   "winner": null
+   "sets": [
+    [
+     6,
+     3
+    ],
+    [
+     6,
+     1
+    ]
+   ],
+   "tb": [
+    null,
+    null
+   ],
+   "status": "finished",
+   "winner": "Taraba Wallberg N. (1)"
   },
   {
    "date": "2026-11-29",
    "tour": "Sharm El Sheikh 23 ITF",
    "level": "ITF",
    "sex": "W",
-   "time": "09:00Live streams1xBet",
+   "time": "09:00",
    "p1": "Ma C. (5)",
    "p2": "Popovic K. (6)",
-   "sets": [],
-   "tb": [],
-   "status": "scheduled",
-   "winner": null
+   "sets": [
+    [
+     4,
+     6
+    ],
+    [
+     6,
+     1
+    ],
+    [
+     6,
+     0
+    ]
+   ],
+   "tb": [
+    null,
+    null,
+    null
+   ],
+   "status": "finished",
+   "winner": "Ma C. (5)"
   },
   {
    "date": "2026-11-29",
@@ -6504,6 +8619,56 @@
    "time": "00:45",
    "p1": "Center O.",
    "p2": "Nordikyan K.",
+   "sets": [
+    [
+     6,
+     2
+    ],
+    [
+     6,
+     3
+    ]
+   ],
+   "tb": [
+    null,
+    null
+   ],
+   "status": "finished",
+   "winner": "Center O."
+  },
+  {
+   "date": "2026-11-29",
+   "tour": "UTR Pro Match Series",
+   "level": "UTR",
+   "sex": "W",
+   "time": "01:00",
+   "p1": "Yan Y.",
+   "p2": "Cohen Perovani S.",
+   "sets": [
+    [
+     6,
+     1
+    ],
+    [
+     6,
+     2
+    ]
+   ],
+   "tb": [
+    null,
+    null
+   ],
+   "status": "finished",
+   "winner": "Yan Y."
+  },
+  {
+   "date": "2026-11-29",
+   "tour": "UTR Pro Match Series",
+   "level": "UTR",
+   "sex": "W",
+   "time": "19:00",
+   "p1": "Kwon B.",
+   "p2": "Kim R.",
    "sets": [],
    "tb": [],
    "status": "scheduled",
@@ -6514,9 +8679,48 @@
    "tour": "UTR Pro Match Series",
    "level": "UTR",
    "sex": "W",
-   "time": "01:00",
-   "p1": "Cohen Perovani S.",
+   "time": "19:00",
+   "p1": "Miroshnichenko V.",
+   "p2": "Center O.",
+   "sets": [],
+   "tb": [],
+   "status": "scheduled",
+   "winner": null
+  },
+  {
+   "date": "2026-11-29",
+   "tour": "UTR Pro Match Series",
+   "level": "UTR",
+   "sex": "W",
+   "time": "20:10",
+   "p1": "Smarty C.",
+   "p2": "Goodman E.",
+   "sets": [],
+   "tb": [],
+   "status": "scheduled",
+   "winner": null
+  },
+  {
+   "date": "2026-11-29",
+   "tour": "UTR Pro Match Series",
+   "level": "UTR",
+   "sex": "W",
+   "time": "20:10",
+   "p1": "Lambert M.",
    "p2": "Yan Y.",
+   "sets": [],
+   "tb": [],
+   "status": "scheduled",
+   "winner": null
+  },
+  {
+   "date": "2026-11-29",
+   "tour": "UTR Pro Match Series",
+   "level": "UTR",
+   "sex": "W",
+   "time": "20:10",
+   "p1": "Walker B.",
+   "p2": "Cohen Perovani S.",
    "sets": [],
    "tb": [],
    "status": "scheduled",
@@ -7577,12 +9781,12 @@
   },
   {
    "date": "2026-11-29",
-   "tour": "Selva Gardena ITF",
+   "tour": "Punta Cana ITF",
    "level": "ITF",
    "sex": "W",
    "time": "--:--",
-   "p1": "Fumagalli S.",
-   "p2": "Giordano M. (13)",
+   "p1": "Artomenko A.",
+   "p2": "Sanchez Bahamon A. (16)",
    "sets": [],
    "tb": [],
    "status": "scheduled",
@@ -7590,12 +9794,90 @@
   },
   {
    "date": "2026-11-29",
-   "tour": "Selva Gardena ITF",
+   "tour": "Punta Cana ITF",
    "level": "ITF",
    "sex": "W",
    "time": "--:--",
-   "p1": "Lazarenko M. (3)",
-   "p2": "Degli Angeli G.",
+   "p1": "Vilar G.",
+   "p2": "Kaler N. (12)",
+   "sets": [],
+   "tb": [],
+   "status": "scheduled",
+   "winner": null
+  },
+  {
+   "date": "2026-11-29",
+   "tour": "Punta Cana ITF",
+   "level": "ITF",
+   "sex": "W",
+   "time": "--:--",
+   "p1": "Kim E.",
+   "p2": "Vyas P. (15)",
+   "sets": [],
+   "tb": [],
+   "status": "scheduled",
+   "winner": null
+  },
+  {
+   "date": "2026-11-29",
+   "tour": "Punta Cana ITF",
+   "level": "ITF",
+   "sex": "W",
+   "time": "--:--",
+   "p1": "Gatica B. (1)",
+   "p2": "Berlanga Bandera M. (10)",
+   "sets": [],
+   "tb": [],
+   "status": "scheduled",
+   "winner": null
+  },
+  {
+   "date": "2026-11-29",
+   "tour": "Punta Cana ITF",
+   "level": "ITF",
+   "sex": "W",
+   "time": "--:--",
+   "p1": "Meyer Auf Der Heide L. (4)",
+   "p2": "Saffar Y. (9)",
+   "sets": [],
+   "tb": [],
+   "status": "scheduled",
+   "winner": null
+  },
+  {
+   "date": "2026-11-29",
+   "tour": "Punta Cana ITF",
+   "level": "ITF",
+   "sex": "W",
+   "time": "--:--",
+   "p1": "Xu B. (8)",
+   "p2": "Dean J. (11)",
+   "sets": [],
+   "tb": [],
+   "status": "scheduled",
+   "winner": null
+  },
+  {
+   "date": "2026-11-29",
+   "tour": "Punta Cana ITF",
+   "level": "ITF",
+   "sex": "W",
+   "time": "15:00",
+   "p1": "Fu K.",
+   "p2": "Kaler H. (13)",
+   "sets": [],
+   "tb": [],
+   "status": "scheduled",
+   "winner": null
+  },
+  {
+   "date": "2026-11-29",
+   "tour": "Punta Cana ITF",
+   "level": "ITF",
+   "sex": "W",
+   "time": "15:00",
+   "p1": "Phelan R.",
+   "p2": "Sharabura K. (14)",
    "sets": [],
    "tb": [],
    "status": "scheduled",
@@ -7659,32 +9941,6 @@
    "level": "ITF",
    "sex": "W",
    "time": "--:--",
-   "p1": "Pieroni S.",
-   "p2": "Kovinic D. (10)",
-   "sets": [],
-   "tb": [],
-   "status": "scheduled",
-   "winner": null
-  },
-  {
-   "date": "2026-11-29",
-   "tour": "Selva Gardena ITF",
-   "level": "ITF",
-   "sex": "W",
-   "time": "--:--",
-   "p1": "Artemeva V. (7)",
-   "p2": "Tamirsi T.",
-   "sets": [],
-   "tb": [],
-   "status": "scheduled",
-   "winner": null
-  },
-  {
-   "date": "2026-11-29",
-   "tour": "Selva Gardena ITF",
-   "level": "ITF",
-   "sex": "W",
-   "time": "--:--",
    "p1": "Panigada M.",
    "p2": "Moccia C. (12)",
    "sets": [],
@@ -7711,6 +9967,19 @@
    "level": "ITF",
    "sex": "W",
    "time": "09:30",
+   "p1": "Fumagalli S.",
+   "p2": "Giordano M. (13)",
+   "sets": [],
+   "tb": [],
+   "status": "scheduled",
+   "winner": null
+  },
+  {
+   "date": "2026-11-29",
+   "tour": "Selva Gardena ITF",
+   "level": "ITF",
+   "sex": "W",
+   "time": "09:30",
    "p1": "Kaegi Z.",
    "p2": "Lacasse R. (14)",
    "sets": [],
@@ -7723,7 +9992,7 @@
    "tour": "Selva Gardena ITF",
    "level": "ITF",
    "sex": "W",
-   "time": "10:30",
+   "time": "11:00",
    "p1": "Lazar A.",
    "p2": "Kim E. (16)",
    "sets": [],
@@ -7736,7 +10005,33 @@
    "tour": "Selva Gardena ITF",
    "level": "ITF",
    "sex": "W",
-   "time": "12:30",
+   "time": "11:10",
+   "p1": "Lazarenko M. (3)",
+   "p2": "Degli Angeli G.",
+   "sets": [],
+   "tb": [],
+   "status": "scheduled",
+   "winner": null
+  },
+  {
+   "date": "2026-11-29",
+   "tour": "Selva Gardena ITF",
+   "level": "ITF",
+   "sex": "W",
+   "time": "12:16",
+   "p1": "Pieroni S.",
+   "p2": "Kovinic D. (10)",
+   "sets": [],
+   "tb": [],
+   "status": "scheduled",
+   "winner": null
+  },
+  {
+   "date": "2026-11-29",
+   "tour": "Selva Gardena ITF",
+   "level": "ITF",
+   "sex": "W",
+   "time": "13:16",
    "p1": "Maines N. (5)",
    "p2": "Groth G.",
    "sets": [],
@@ -7749,9 +10044,22 @@
    "tour": "Selva Gardena ITF",
    "level": "ITF",
    "sex": "W",
-   "time": "13:30",
+   "time": "14:16",
    "p1": "Peer L.",
    "p2": "Bougouffa H. (15)",
+   "sets": [],
+   "tb": [],
+   "status": "scheduled",
+   "winner": null
+  },
+  {
+   "date": "2026-11-29",
+   "tour": "Selva Gardena ITF",
+   "level": "ITF",
+   "sex": "W",
+   "time": "15:16",
+   "p1": "Artemeva V. (7)",
+   "p2": "Tamirsi T.",
    "sets": [],
    "tb": [],
    "status": "scheduled",
@@ -7967,6 +10275,175 @@
   },
   {
    "date": "2026-11-30",
+   "tour": "Bogotá challenger",
+   "level": "Challenger",
+   "sex": "M",
+   "time": "--:--",
+   "p1": "Aboian V. (3)",
+   "p2": "Alves M.",
+   "sets": [],
+   "tb": [],
+   "status": "scheduled",
+   "winner": null
+  },
+  {
+   "date": "2026-11-30",
+   "tour": "Bogotá challenger",
+   "level": "Challenger",
+   "sex": "M",
+   "time": "16:00",
+   "p1": "Andrade Da Silva L.",
+   "p2": "Rodriguez Rodriguez J.",
+   "sets": [],
+   "tb": [],
+   "status": "scheduled",
+   "winner": null
+  },
+  {
+   "date": "2026-11-30",
+   "tour": "Temuco challenger",
+   "level": "Challenger",
+   "sex": "M",
+   "time": "16:00",
+   "p1": "Gomez F. (1)",
+   "p2": "Loureiro J.",
+   "sets": [],
+   "tb": [],
+   "status": "scheduled",
+   "winner": null
+  },
+  {
+   "date": "2026-11-30",
+   "tour": "Temuco challenger",
+   "level": "Challenger",
+   "sex": "M",
+   "time": "16:00",
+   "p1": "Torrealba B.",
+   "p2": "Ratti L. (7)",
+   "sets": [],
+   "tb": [],
+   "status": "scheduled",
+   "winner": null
+  },
+  {
+   "date": "2026-11-30",
+   "tour": "Temuco challenger",
+   "level": "Challenger",
+   "sex": "M",
+   "time": "16:00",
+   "p1": "Braga B.",
+   "p2": "Janvier M.",
+   "sets": [],
+   "tb": [],
+   "status": "scheduled",
+   "winner": null
+  },
+  {
+   "date": "2026-11-30",
+   "tour": "Temuco challenger",
+   "level": "Challenger",
+   "sex": "M",
+   "time": "16:00",
+   "p1": "Dickerson R.",
+   "p2": "Fernandez B.",
+   "sets": [],
+   "tb": [],
+   "status": "scheduled",
+   "winner": null
+  },
+  {
+   "date": "2026-11-30",
+   "tour": "Temuco challenger",
+   "level": "Challenger",
+   "sex": "M",
+   "time": "16:00",
+   "p1": "Saraiva Dos Santos P.",
+   "p2": "Ayeni A. (8)",
+   "sets": [],
+   "tb": [],
+   "status": "scheduled",
+   "winner": null
+  },
+  {
+   "date": "2026-11-30",
+   "tour": "Temuco challenger",
+   "level": "Challenger",
+   "sex": "M",
+   "time": "16:00",
+   "p1": "Dutra da Silva D.",
+   "p2": "Kuhar M.",
+   "sets": [],
+   "tb": [],
+   "status": "scheduled",
+   "winner": null
+  },
+  {
+   "date": "2026-11-30",
+   "tour": "Temuco challenger",
+   "level": "Challenger",
+   "sex": "M",
+   "time": "16:00",
+   "p1": "Kicker N. (6)",
+   "p2": "Perez B.",
+   "sets": [],
+   "tb": [],
+   "status": "scheduled",
+   "winner": null
+  },
+  {
+   "date": "2026-11-30",
+   "tour": "Temuco challenger",
+   "level": "Challenger",
+   "sex": "M",
+   "time": "16:00",
+   "p1": "Brown P.",
+   "p2": "Soto M. (2)",
+   "sets": [],
+   "tb": [],
+   "status": "scheduled",
+   "winner": null
+  },
+  {
+   "date": "2026-11-30",
+   "tour": "Temuco challenger",
+   "level": "Challenger",
+   "sex": "M",
+   "time": "16:00",
+   "p1": "Zarate C. (5)",
+   "p2": "Bojicic Ono L.",
+   "sets": [],
+   "tb": [],
+   "status": "scheduled",
+   "winner": null
+  },
+  {
+   "date": "2026-11-30",
+   "tour": "Temuco challenger",
+   "level": "Challenger",
+   "sex": "M",
+   "time": "16:00",
+   "p1": "Fancutt T.",
+   "p2": "Marcondes I. (3)",
+   "sets": [],
+   "tb": [],
+   "status": "scheduled",
+   "winner": null
+  },
+  {
+   "date": "2026-11-30",
+   "tour": "Soma Bay 2 challenger",
+   "level": "Challenger",
+   "sex": "M",
+   "time": "09:00",
+   "p1": "Beckley A.",
+   "p2": "Zakaryia F.",
+   "sets": [],
+   "tb": [],
+   "status": "scheduled",
+   "winner": null
+  },
+  {
+   "date": "2026-11-30",
    "tour": "Soma Bay 2 challenger",
    "level": "Challenger",
    "sex": "M",
@@ -7983,20 +10460,7 @@
    "tour": "Soma Bay 2 challenger",
    "level": "Challenger",
    "sex": "M",
-   "time": "10:00",
-   "p1": "Beckley A.",
-   "p2": "Zakaryia F.",
-   "sets": [],
-   "tb": [],
-   "status": "scheduled",
-   "winner": null
-  },
-  {
-   "date": "2026-11-30",
-   "tour": "Soma Bay 2 challenger",
-   "level": "Challenger",
-   "sex": "M",
-   "time": "10:00",
+   "time": "10:00Live streams1xBet",
    "p1": "Milev Y.",
    "p2": "Funk A.",
    "sets": [],
@@ -8516,9 +10980,74 @@
    "tour": "UTR Pro Tennis Series 3",
    "level": "UTR",
    "sex": "M",
+   "time": "15:10",
+   "p1": "Franchini S.",
+   "p2": "Crosio F.",
+   "sets": [],
+   "tb": [],
+   "status": "scheduled",
+   "winner": null
+  },
+  {
+   "date": "2026-11-30",
+   "tour": "UTR Pro Tennis Series 3",
+   "level": "UTR",
+   "sex": "M",
+   "time": "17:00",
+   "p1": "Ciurletti A.",
+   "p2": "De Pellegrin V.",
+   "sets": [],
+   "tb": [],
+   "status": "scheduled",
+   "winner": null
+  },
+  {
+   "date": "2026-11-30",
+   "tour": "UTR Pro Tennis Series 3",
+   "level": "UTR",
+   "sex": "M",
    "time": "18:00",
    "p1": "Kotarski A.",
    "p2": "Stice T.",
+   "sets": [],
+   "tb": [],
+   "status": "scheduled",
+   "winner": null
+  },
+  {
+   "date": "2026-11-30",
+   "tour": "UTR Pro Tennis Series 3",
+   "level": "UTR",
+   "sex": "M",
+   "time": "18:10",
+   "p1": "Doria L.",
+   "p2": "Jara-Lozano N.",
+   "sets": [],
+   "tb": [],
+   "status": "scheduled",
+   "winner": null
+  },
+  {
+   "date": "2026-11-30",
+   "tour": "UTR Pro Tennis Series 3",
+   "level": "UTR",
+   "sex": "M",
+   "time": "21:00",
+   "p1": "Lessard H.",
+   "p2": "Karahan A.",
+   "sets": [],
+   "tb": [],
+   "status": "scheduled",
+   "winner": null
+  },
+  {
+   "date": "2026-11-30",
+   "tour": "UTR Pro Tennis Series 3",
+   "level": "UTR",
+   "sex": "M",
+   "time": "22:10",
+   "p1": "Carpenter M.",
+   "p2": "Saleh A.",
    "sets": [],
    "tb": [],
    "status": "scheduled",
@@ -8539,12 +11068,116 @@
   },
   {
    "date": "2026-11-30",
+   "tour": "UTR Pro Tennis Series 5",
+   "level": "UTR",
+   "sex": "M",
+   "time": "10:15",
+   "p1": "Gimenez Perez C.",
+   "p2": "Mandou Berranger I.",
+   "sets": [],
+   "tb": [],
+   "status": "scheduled",
+   "winner": null
+  },
+  {
+   "date": "2026-11-30",
+   "tour": "UTR Pro Tennis Series 5",
+   "level": "UTR",
+   "sex": "M",
+   "time": "11:25",
+   "p1": "Seres F.",
+   "p2": "Porras J.",
+   "sets": [],
+   "tb": [],
+   "status": "scheduled",
+   "winner": null
+  },
+  {
+   "date": "2026-11-30",
+   "tour": "UTR Pro Tennis Series 9",
+   "level": "UTR",
+   "sex": "M",
+   "time": "00:00",
+   "p1": "Bao D.",
+   "p2": "Hahn J.",
+   "sets": [],
+   "tb": [],
+   "status": "scheduled",
+   "winner": null
+  },
+  {
+   "date": "2026-11-30",
    "tour": "UTR Pro Tennis Series 9",
    "level": "UTR",
    "sex": "M",
    "time": "00:05",
    "p1": "Jones S.",
    "p2": "Bruce-Smith J.",
+   "sets": [],
+   "tb": [],
+   "status": "scheduled",
+   "winner": null
+  },
+  {
+   "date": "2026-11-30",
+   "tour": "UTR Pro Tennis Series 9",
+   "level": "UTR",
+   "sex": "M",
+   "time": "01:10",
+   "p1": "Patton T.",
+   "p2": "Beale J.",
+   "sets": [],
+   "tb": [],
+   "status": "scheduled",
+   "winner": null
+  },
+  {
+   "date": "2026-11-30",
+   "tour": "UTR Pro Tennis Series 9",
+   "level": "UTR",
+   "sex": "M",
+   "time": "01:10",
+   "p1": "Gaal C.",
+   "p2": "Vuglar L.",
+   "sets": [],
+   "tb": [],
+   "status": "scheduled",
+   "winner": null
+  },
+  {
+   "date": "2026-11-30",
+   "tour": "UTR Pro Tennis Series 9",
+   "level": "UTR",
+   "sex": "M",
+   "time": "02:30",
+   "p1": "Connaughton L.",
+   "p2": "Jones S.",
+   "sets": [],
+   "tb": [],
+   "status": "scheduled",
+   "winner": null
+  },
+  {
+   "date": "2026-11-30",
+   "tour": "UTR Pro Tennis Series 9",
+   "level": "UTR",
+   "sex": "M",
+   "time": "02:30",
+   "p1": "Van Der Merwe W.",
+   "p2": "Brownrigg N.",
+   "sets": [],
+   "tb": [],
+   "status": "scheduled",
+   "winner": null
+  },
+  {
+   "date": "2026-11-30",
+   "tour": "UTR Pro Tennis Series 5",
+   "level": "UTR",
+   "sex": "W",
+   "time": "09:00",
+   "p1": "Kubalova K.",
+   "p2": "Szymczuch O.",
    "sets": [],
    "tb": [],
    "status": "scheduled",
@@ -8584,6 +11217,19 @@
    "time": "15:00",
    "p1": "Hradecka L.",
    "p2": "Vargova V.",
+   "sets": [],
+   "tb": [],
+   "status": "scheduled",
+   "winner": null
+  },
+  {
+   "date": "2026-11-30",
+   "tour": "UTR Pro Tennis Series 9",
+   "level": "UTR",
+   "sex": "W",
+   "time": "00:00",
+   "p1": "Mickoska S.",
+   "p2": "Kim E.",
    "sets": [],
    "tb": [],
    "status": "scheduled",
