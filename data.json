@@ -1,13 +1,13 @@
 {
  "kind": "predictor-live-feed",
  "version": 1,
- "generatedAt": "2026-12-24T21:24:42Z",
+ "generatedAt": "2026-12-25T01:38:04Z",
  "source": "TennisExplorer daily matches pages, type=all, singles only",
  "timeNote": "Times are TennisExplorer display times, passed through unchanged.",
  "counts": {
-  "2026-12-23": 0,
   "2026-12-24": 0,
-  "2026-12-25": 0
+  "2026-12-25": 0,
+  "2026-12-26": 0
  },
  "matches": []
 }
